@@ -2,24 +2,21 @@ Anslagstavla
 Anslagstavlan är till för att anslå justerade protokoll från regionfullmäktige, regionstyrelse och nämnder samt kallelser.
 Kallelser
 Regionfullmäktige
-Datum: 25–26 november 2026
-Tid: 25 november 09:00-ca 17:00, 26 november 08:30
-Plats: Glasannexet, Kalmarsalen, Skeppsbrogatan 49, Kalmar
-Läs kallelse och handlingar
+Datum:
+Tid:
+Plats:
 Anslag av protokoll
 Regionfullmäktige
-Mötesdatum: 2026-10-19
-Anslås: 2026-10-30
-Anslaget till och med: 2026-11-24
-Läs protokoll
-Regionstyrelsen
-Mötesdatum: 2026-10-30
-Anslås: 2026-11-06
-Anslaget till och med: 2026-11-28
-Läs protokoll
-Regionstyrelsens personalutskott
 Mötesdatum:
 Anslås:
+Regionstyrelsen
+Mötesdatum:
+Anslås:
+Regionstyrelsens personalutskott
+Mötesdatum: 2026-11-10
+Anslås: 2026-11-30
+Anslaget till och med: 2026-12-23
+Läs protokoll
 Regionstyrelsens arbetsutskott
 Mötesdatum:
 Anslås:
@@ -47,10 +44,8 @@ Anslås: 2026-11-10
 Anslaget till och med: 2026-12-04
 Läs protokoll
 Regionrevisionens presidium
-Mötesdatum: 2026-10-21
-Anslås: 2026-11-03
-Anslaget till och med: 2026-11-27
-Läs protokoll
+Mötesdatum:
+Anslås:
 Folkhögskolestyrelsen
 Mötesdatum: 2026-11-11
 Anslås: 2026-11-24
