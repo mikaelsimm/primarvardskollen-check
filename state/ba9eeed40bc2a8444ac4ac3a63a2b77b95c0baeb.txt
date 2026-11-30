@@ -1,0 +1,38 @@
+Aktuellt
+Filtrera nyheter på år och månad, resultatet uppdateras direkt vid val av filter.
+År
+Välj år
+2026
+2025
+2024
+2023
+2022
+2021
+2020
+Månad
+Välj månad
+2026-11-16
+Nytt: Stroke och TIA
+Kunskapsstödet Stroke ersätts av 2 nya:  Stroke och TIA, akut   och  Stroke och TIA, uppföljning  .
+2026-11-03
+Uppdaterat: Vitiligo
+Kunskapsstödet Vitiligo har uppdaterats med utökade behandlingsråd.
+2026-10-22
+Uppdaterat: Pyrofosfatartrit
+Kunskapsstödet Pyrofosfatartrit (pseudogikt) har uppdaterats.
+2026-10-16
+Nytt: Yrsel, akut
+Nu finns ett nytt kompletterande kunskapsstöd om akut yrsel.
+2026-06-30
+Uppdaterat: Kronisk njursjukdom
+Kunskapsstödet  Njursjukdom – nedsatt njurfunktion och/eller albuminuri   byter i samband med uppdatering namn till  Kronisk njursjukdom  . Den nya versionen omfattar även initial bedömning av akut njurskada och albuminuri.
+2026-06-30
+Nytt: Diabetes hos vuxna och Diabetes typ 2
+Kunskapsstödet Diabetes hos vuxna har ersatts med två nya:  Diabetes hos vuxna - utredning och diagnostik   och  Diabetes typ 2 – behandling och uppföljning.
+2026-06-22
+Uppdaterat: Stressrelaterad psykisk ohälsa
+Diagnoskoden  Utmattningssyndrom   utgår ur den nya uppdaterade sjukdomsklassifikationen ICD-11 som implementeras i svenska vårdsystem 2028. Det innebär att den kliniska bilden behöver klassificeras på annat sätt.
+2026-06-09
+Uppdaterat vårdprogram: Buksarkom
+Nu finns en ny version av det tidigaret SVF:et  Buksarkom (GIST) och gynekologiska sarkom  ,    baserat på kunskapsstödet  Buksarkom   från 1177 för vårdpersonal. Informationen om gynekologiska sarkom har tagits bort från den nya versionen men återfinns i Viss vårdprogram  Livmoderkroppscancer och livmodersarkom inklusive SVF  .
+Skriv ut sidan

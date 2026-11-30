@@ -1,0 +1,51 @@
+Lyssna
+Hälso- och sjukvård
+Här har vi samlat grundläggande vägledning om vad som gäller för vårdgivares behandling av personuppgifter inom hälso- och sjukvården. Vägledningen är riktad till vårdgivare, framförallt till chefer, verksamhetsutvecklare och personer som jobbar med it-utveckling hos en vårdgivare.
+Texterna presenterar endast vissa huvuddrag i regleringen. De innehåller förenklingar och är inte uttömmande. Det är alltid författningstexten som gäller.
+Grundläggande principer och rättslig grund           – för vårdgivare
+Vägledning om de grundläggande principerna som gäller vid behandling av personuppgifter, samt vägledning om de rättsliga grunder som vårdgivare kan använda.
+Grundläggande principer och rättslig grund
+Personuppgiftsansvar – för vårdgivare
+Vägledning om vem som är personuppgiftsansvarig inom hälso- och sjukvården, vad ansvaret innebär och vad som gäller för personuppgiftsbiträden.
+Personuppgiftsansvarig och personuppgiftsbiträde
+Den registrerades rättigheter – för vårdgivare
+Vägledning om den registrerades rättigheter vid behandling av personuppgifter.
+Den registrerades rättigheter
+Informationssäkerhet – för vårdgivare
+Vägledning om några viktiga delar av ett effektivt säkerhetsarbete för vårdgivare i syfte att skydda personuppgifter.
+Informationssäkerhet
+Tilldelning av behörighet till uppgifter – för vårdgivare
+Vägledning om vad ni som vårdgivare behöver tänka på när det gäller att tilldela enskilda behörighet till uppgifter.
+Tilldelning av behörighet
+Kontroll av åtkomst till uppgifter - för vårdgivare
+Vägledning om vad vårdgivare bör tänka på vid kontroll av åtkomst till uppgifter.
+Kontroll av åtkomst till uppgifter
+Om patientdatalagen och SVOD
+Översiktlig information om patientdatalagen och SVOD. Dessa lagar kompletterar GDPR.
+Om patientdatalagen och SVOD
+Nationella och regionala kvalitetsregister
+Översiktlig information om vad som gäller vid behandling av personuppgifter i nationella och regionala kvalitetsregister.
+Nationella och regionala kvalitetsregister
+Frågor och svar – för vårdgivare
+Frågor och svar om att behandla personuppgifter i hälso- och sjukvården
+Frågor och svar – för vårdgivare
+Följ tillämpliga dataskyddsregler
+Inom hälso- och sjukvården behandlas en stor mängd känsliga personuppgifter. All behandling av personuppgifter behöver följa tillämpliga dataskyddsregler.
+GDPR är direkt tillämplig som svensk lag. Ni som vårdgivare måste alltså tillämpa GDPR. Det finns också reglering som kompletterar GDPR inom hälso- och sjukvården. Kompletterande reglering är till exempel patientdatalagen (2008:355), lagen (2022:913) om sammanhållen vård- och omsorgsdokumentation (SVOD) och Socialstyrelsens föreskrifter och allmänna råd om journalföring och behandling av personuppgifter i hälso- och sjukvården (HSLF-FS 2016:40).
+Vad är en vårdgivare?
+Vi använder här uttrycket vårdgivare på samma sätt som i patientdatalagen och SVOD. Med vårdgivare avses i de lagarna statlig myndighet, region och kommun i fråga om sådan hälso- och sjukvård som myndigheten, regionen eller kommunen har ansvar för samt annan juridisk person eller enskild näringsidkare som bedriver hälso- och sjukvård.
+1 kap. 3 § Patientdatalag (2008:355), hos Sveriges riksdag
+1 kap. 1 § Lagen (2022:913) om sammanhållen vård- och omsorgsdokumentation, hos Sveriges riksdag
+Vad menas med behandling av personuppgifter?
+I GDPR menas med ”behandling” allt som görs med personuppgifter. Det är ett vidsträckt begrepp. Till exempel innefattas insamling, registrering, organisering, lagring, bearbetning eller ändring, återvinning, inhämtande, användning, utlämnande genom översändande, spridning eller annat tillhandahållande av uppgifter, sammanställning eller samkörning, blockering, utplåning eller förstöring av personuppgifter.
+Se IMY:s webbinarium om hantering av personuppgifter i hälso- och sjukvården
+Tillsyn
+IMY har tillsyn över hur vårdgivare tillämpar dataskyddsbestämmelser. Inspektionen för vård och omsorg (IVO) är tillsynsmyndighet för hälso- och sjukvården.
+Så arbetar vi med tillsyn
+Vägledningen för användning av hälsodata
+Denna vägledning har tagits fram inom ramen ett regeringsuppdrag som IMY och E-hälsomyndigheten har utfört under hösten 2025 och delar av våren 2026. Uppdraget var att etablera former för och ta fram juridisk vägledning för användningen av hälsodata. På E-hälsomyndighetens hemsida finns en söktjänst för vägledning på hälsodataområdet som innefattar vägledning från flera myndigheter.
+Juridisk söktjänst för användning av hälsodata
+Senast uppdaterad: 21 april 2026
+Skriv ut
+Sidans etiketter
+Dataskydd
