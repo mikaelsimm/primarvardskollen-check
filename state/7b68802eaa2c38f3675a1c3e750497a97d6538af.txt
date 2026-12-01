@@ -9,17 +9,17 @@ Sök efter publikationer
 Ange söktext
 Verksamhetsområde
 Tandvård
-Hälso- och sjukvård
 Socialtjänst
+Hälso- och sjukvård
 Välj ämnesområde
 Tandvård
+Ekonomiskt bistånd
 Barn och familj
 Äldre
 Funktionshinder
 Beredskap
 Psykisk ohälsa
 Läkemedel
-Ekonomiskt bistånd
 Våld- och brott
 Hjälpmedel
 Dödsfall
@@ -61,7 +61,21 @@ Välj årtal
 2025
 2026
 Antal publikationer:
-466
+468
+HSLF-FS H2026:44 Socialstyrelsens föreskrifter  om ändring i föreskrifterna och allmänna råden (HSLF-FS 2026:10) om krav för tillstånd för att bedriva viss tandvårdsverksamhet;
+Artikelnummer:
+2026-12-10543
+|
+Publicerad:
+2026-12-07
+Visa mer
+HSLF-FS 2026:45 Socialstyrelsens kungörelse om ändring i allmänna råden (SOSFS 2013:1) om ekonomiskt bistånd;
+Artikelnummer:
+2026-12-10579
+|
+Publicerad:
+2026-12-04
+Visa mer
 HSLF-FS 2026:41 Socialstyrelsens föreskrifter och allmänna råd om krav på delegering för ersättning inom det statliga tandvårdsstödet;
 Artikelnummer:
 2026-11-10541
@@ -117,20 +131,6 @@ Artikelnummer:
 |
 Publicerad:
 2026-09-03
-Visa mer
-HSLF-FS 2026:27 Socialstyrelsens föreskrifter om ändring i Socialstyrelsens föreskrifter HSLF-FS (2023:33) om uppgiftsskyldighet  till Socialstyrelsens patientregister
-Artikelnummer:
-2026-6-10367
-|
-Publicerad:
-2026-07-02
-Visa mer
-Förteckning över den 1 januari 2026 gällande författningar m.m. som Socialstyrelsen beslutat
-Artikelnummer:
-2026-4-10238
-|
-Publicerad:
-2026-04-30
 Visa mer
 Sök konsoliderade föreskrifter och allmänna råd
 Rubrik

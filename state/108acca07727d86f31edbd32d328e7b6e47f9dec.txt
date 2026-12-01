@@ -228,7 +228,7 @@ Ingen region har remisskrav för fysioterapi.
 Följande regioner har inte heller remisskrav för läkare: Östergötland, Kalmar, Skåne och Halland.
 Regionernas remisskrav i öppenvården
 Region med uppgift om länskod
-Remisskrav på läkare inom
+Remisskrav inom
 Stockholm 01
 Remisskrav gäller för LOU-upphandlade avtal inom:
 – Avancerad fotkirurgi
@@ -322,7 +322,7 @@ Norrbotten 25
 Remisskrav endast för neuropsykiatriska utredningar.
 Publiceringsinformation
 Senast uppdaterad:
-11 november 2026
+1 december 2026
 Först publicerad:
 7 augusti 2025
 Kontaktformulär SKR
