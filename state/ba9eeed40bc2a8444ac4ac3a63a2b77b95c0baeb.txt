@@ -11,6 +11,9 @@ Välj år
 2020
 Månad
 Välj månad
+2026-12-02
+Uppdaterat: Adhd hos vuxna
+I uppdateringen av kunskapsstödet  Adhd hos vuxna   framgår att stöd och behandling bör erbjudas så tidigt som möjligt, även innan eventuell diagnos.
 2026-11-16
 Nytt: Stroke och TIA
 Kunskapsstödet Stroke ersätts av 2 nya:  Stroke och TIA, akut   och  Stroke och TIA, uppföljning  .
@@ -32,7 +35,4 @@ Kunskapsstödet Diabetes hos vuxna har ersatts med två nya:  Diabetes hos vuxna
 2026-06-22
 Uppdaterat: Stressrelaterad psykisk ohälsa
 Diagnoskoden  Utmattningssyndrom   utgår ur den nya uppdaterade sjukdomsklassifikationen ICD-11 som implementeras i svenska vårdsystem 2028. Det innebär att den kliniska bilden behöver klassificeras på annat sätt.
-2026-06-09
-Uppdaterat vårdprogram: Buksarkom
-Nu finns en ny version av det tidigaret SVF:et  Buksarkom (GIST) och gynekologiska sarkom  ,    baserat på kunskapsstödet  Buksarkom   från 1177 för vårdpersonal. Informationen om gynekologiska sarkom har tagits bort från den nya versionen men återfinns i Viss vårdprogram  Livmoderkroppscancer och livmodersarkom inklusive SVF  .
 Skriv ut sidan

@@ -2,8 +2,22 @@ Anslagstavlan
 Det här är Region Kronobergs officiella anslagstavla. Här publicerar vi aktuella anslag och kungörelser med länkar till protokoll.
 Information om hur du överklagar beslut
 Filtrera på:
+Kallelse
 Anslag/bevis
 Kallelse
+Nämnden för folkhälsa och vårdval
+När:
+2026-12-07, kl 13:00
+Var:
+Zeus, Växjö sjukhus
+Kallelse nämnden för folkhälsa och vårdval 2026-12-07
+Anslag/bevis
+Regionfullmäktige
+Datum för uppsättande:
+2026-12-03
+Datum för nedtagande:
+2026-12-25
+Protokoll regionfullmäktige 2026-11-25
 Anslag/bevis
 Hälso- och sjukvårdsnämnden
 Datum för uppsättande:
@@ -11,14 +25,6 @@ Datum för uppsättande:
 Datum för nedtagande:
 2026-12-23
 Protokoll hälso- och sjukvårdnsämnden 2026-11-24
-Kallelse
-Patientnämnden
-När:
-2026-12-02, kl 00:00
-Var:
-Bolmen, regionhuset, Nygatan 20, Växjö
-Sammanträdet är inte öppet för allmänheten.
-Kallelse
 Anslag/bevis
 Regionala  utvecklingsnämnden
 Datum för uppsättande:
@@ -82,10 +88,3 @@ Datum för uppsättande:
 Datum för nedtagande:
 2026-12-05
 Protokoll regionstyrelsen 2026-11-10
-Anslag/bevis
-Organisationsberedningen
-Datum för uppsättande:
-2026-11-10
-Datum för nedtagande:
-2026-12-02
-Protokoll organisationsberedning 2026-11-04
