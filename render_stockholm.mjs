@@ -20,6 +20,12 @@ try {
     throw Error(`Sidan renderades inte: ${error.message.split("\n")[0]}; URL ${page.url()}; titel ${title}; text ${excerpt}`);
   });
 
+  await page.locator('main a[href*="/globalassets/"][href*=".pdf"]').first()
+    .waitFor({ timeout: 30000 }).catch(async () => {
+      const excerpt = (await page.locator("main").innerText().catch(() => "")).slice(0, 500);
+      throw Error(`Dokumentlänkarna laddades inte; sidtext: ${excerpt}`);
+    });
+
   const content = await page.locator("main").evaluate(main => {
     const lines = main.innerText.split("\n").map(line => line.trim()).filter(Boolean);
     const links = [...main.querySelectorAll("a[href]")].map(a => ({
