@@ -1,7 +1,6 @@
 Här hittar du information om pågående driftstörningar, planerat underhåll samt uppdateringar. Äldre meddelanden för respektive tjänst finns under rubriken Historik.
 Aktuellt
-Alla tjänster är för tillfället nere.
-På grund av servicefönster och release 21.19 är tjänsterna tillfälligt nedstängda.
+VARA-exportfil blir försenad natten mellan onsdag och torsdag.
 Historik
 Recepttjänsten
 Externa testmiljöer

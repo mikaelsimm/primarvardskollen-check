@@ -1,4 +1,9 @@
 Nyheter och driftinformation
+DC-nytt: Nya koagulationsinstrument och remissrutiner
+Klinisk kemi och transfusionsmedicin informerar om övergång till nya koagulationsinstrument och reagens samt nya remissrutiner vid blodgruppering och förenlighetsprövning (BAS-test)/blodrekvisition.
+Publicerad:
+03 december 2026
+Kategori: 	 Diagnostiskt centrum
 Tidig influensasäsong i år
 Influensasäsongen har nu startat i Kalmar län och antalet sjuka väntas öka under de kommande veckorna. Vaccination är det bästa sättet att skydda sig mot allvarlig sjukdom.
 Publicerad:
@@ -9,11 +14,6 @@ Region Kalmar län har tagit ett politiskt beslut om att bli en antibiotikasmart
 Publicerad:
 27 november 2026
 Kategori: 	 Läkemedel, 	 Region Kalmar län
-E-hälsomyndigheten
-Planerat driftunderhåll
-Genomförs:
-02 december 2026 22:00 - 03 december 2026 07:00
-Kategori: 	 Driftinformation
 Ny inloggningslösning i Cosmic från och med den 30 november
 Servicemeddelande
 Genomförs:
@@ -39,11 +39,11 @@ Region Kalmar län ska under de kommande åren införa digitala kallelser. Det i
 Publicerad:
 12 oktober 2026
 Vaccination mot influensa och covid-19
-Nu har höstens vaccinationsinsats mot influensa och covid-19 i Region Kalmar län startat. Inför säsongen publiceras uppdaterade medicinska riktlinjer tillsammans med en gemensam säsongsinformation och ett nytt samtalsstöd för personal som vaccinerar.
+Höstens vaccinationsinsats mot influensa och covid-19 i Region Kalmar län pågår nu. Inför säsongen publicerades uppdaterade medicinska riktlinjer tillsammans med en gemensam säsongsinformation och ett nytt samtalsstöd för personal som vaccinerar.
 Publicerad:
 12 oktober 2026
 Uppdaterad:
-09 november 2026
+03 december 2026
 Kategori: 	 Smittskydd
 DC-nytt: Information om hemolys och svarskommentar
 Hemolys innebär att röda blodkroppar har gått sönder i provet, vilket kan påverka vissa analyser.
