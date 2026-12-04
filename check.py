@@ -1,4 +1,4 @@
-import hashlib, json, difflib, datetime, pathlib, requests
+import hashlib, json, difflib, datetime, pathlib, requests, subprocess
 from bs4 import BeautifulSoup
 
 SOURCES = [l.strip() for l in open("sources.txt") if l.strip() and not l.startswith("#")]
@@ -11,19 +11,33 @@ HEADERS = {
     "Accept-Language": "sv-SE,sv;q=0.9,en;q=0.8",
 }
 
+# Pilot: this page serves a JavaScript placeholder to plain HTTP clients.
+RENDERED = {"https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/"}
+
 for url in SOURCES:
     f = STATE / (hashlib.sha1(url.encode()).hexdigest() + ".txt")
     try:
-        r = requests.get(url, timeout=30, headers=HEADERS)
-        r.raise_for_status()
-        if url.lower().endswith(".pdf"):
-            text = hashlib.sha1(r.content).hexdigest()
+        if url in RENDERED:
+            # Keep the older HTTP baseline separate: it may contain only the JS warning.
+            f = f.with_name(f.stem + ".rendered.txt")
+            run = subprocess.run(["node", "render_stockholm.mjs", url],
+                                 capture_output=True, text=True, timeout=120)
+            if run.returncode:
+                raise RuntimeError(run.stderr.strip()[:400] or "Webbläsarkontrollen misslyckades")
+            text = run.stdout.strip()
+            if not text.startswith("Vårdcentral\n"):
+                raise RuntimeError("Avtalssidan saknar väntat innehåll")
         else:
-            soup = BeautifulSoup(r.text, "html.parser")
-            for t in soup(["script", "style", "nav", "header", "footer", "noscript"]):
-                t.decompose()
-            main = soup.find("main") or soup
-            text = "\n".join(l.strip() for l in main.get_text("\n").splitlines() if l.strip())
+            r = requests.get(url, timeout=30, headers=HEADERS)
+            r.raise_for_status()
+            if url.lower().endswith(".pdf"):
+                text = hashlib.sha1(r.content).hexdigest()
+            else:
+                soup = BeautifulSoup(r.text, "html.parser")
+                for t in soup(["script", "style", "nav", "header", "footer", "noscript"]):
+                    t.decompose()
+                main = soup.find("main") or soup
+                text = "\n".join(l.strip() for l in main.get_text("\n").splitlines() if l.strip())
     except Exception as e:
         status.append(f"OTILLGÄNGLIG | {url} | {e}")
         continue
