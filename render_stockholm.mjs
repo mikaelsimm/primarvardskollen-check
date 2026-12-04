@@ -49,15 +49,15 @@ try {
       const document = await context.request.get(link.url, { timeout: 20000 });
       if (!document.ok()) throw Error(`HTTP ${document.status()}`);
       const bytes = await document.body();
-      if (!bytes.subarray(0, 4).equals(Buffer.from("%PDF"))) throw Error("Innehållet är inte en PDF");
+      if (!bytes.subarray(0, 4).equals(Buffer.from("%PDF"))) throw Error(`Innehållet är inte en PDF (${document.headers()["content-type"] || "okänd typ"}, ${bytes.subarray(0, 100).toString("utf8").replace(/\s+/g, " ")})`);
       hashes.push(`${link.label} | ${link.url} | SHA256 ${createHash("sha256").update(bytes).digest("hex")}`);
     } catch (error) {
-      failures.push(`${link.label}: ${error.message}`);
+      failures.push(`${link.label} | ${link.url}`);
     }
   }
-  if (failures.length) throw Error(`Bilagor kunde inte kontrolleras (${failures.length}/${documents.length}): ${failures.slice(0, 3).join("; ")}`);
+  if (failures.length) console.error(`Bilagor kunde inte kontrolleras (${failures.length}/${documents.length}): ${failures.slice(0, 3).join("; ")}`);
 
-  process.stdout.write(["Vårdcentral", ...content.lines, "LÄNKAR", ...unique.map(link => `${link.label} | ${link.url}`), "BILAGOR", ...hashes].join("\n") + "\n");
+  process.stdout.write(["Vårdcentral", ...content.lines, "LÄNKAR", ...unique.map(link => `${link.label} | ${link.url}`), "BILAGOR", ...hashes, ...(failures.length ? ["BILAGOR EJ VERIFIERADE", ...failures] : [])].join("\n") + "\n");
 } catch (error) {
   console.error(error.message);
   process.exitCode = 1;
