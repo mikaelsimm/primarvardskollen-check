@@ -25,6 +25,7 @@ for url in SOURCES:
             if run.returncode:
                 raise RuntimeError(run.stderr.strip()[:400] or "Webbläsarkontrollen misslyckades")
             text = run.stdout.strip()
+            partial = "BILAGOR EJ VERIFIERADE" in text
             if not text.startswith("Vårdcentral\n"):
                 raise RuntimeError("Avtalssidan saknar väntat innehåll")
         else:
@@ -50,6 +51,8 @@ for url in SOURCES:
         status.append(f"ÄNDRAD | {url}")
     else:
         status.append(f"OFÖRÄNDRAD | {url}")
+    if url in RENDERED and partial:
+        status.append(f"DELVIS KONTROLLERAD | {url} | Sidtext och länkar lästa; PDF-innehåll kunde inte verifieras")
     f.write_text(text)
 
 json.dump({"datum": str(datetime.date.today()), "ändringar": changes, "status": status},
