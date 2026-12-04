@@ -13,6 +13,14 @@ HEADERS = {
 
 # Pilot: this page serves a JavaScript placeholder to plain HTTP clients.
 RENDERED = {"https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/"}
+SKANE_BROWSER = {
+    "https://vardgivare.skane.se/uppdrag-avtal/lov/informationsmote-och-dialogmote/",
+    "https://vardgivare.skane.se/kompetens-utveckling/nyheter/?archive=true",
+    "https://www.skane.se/politik-och-demokrati/politik/politiska-organ/primarvardsnamnden/",
+    "https://vardgivare.skane.se/kompetens-utveckling/sakkunniggrupper/ako-skane/",
+    "https://vardgivare.skane.se/vardriktlinjer/lakemedel/skanelistan-med-bakgrundsmaterial/",
+    "https://driftinfo.skane.se/",
+}
 
 for url in SOURCES:
     f = STATE / (hashlib.sha1(url.encode()).hexdigest() + ".txt")
@@ -28,6 +36,15 @@ for url in SOURCES:
             partial = "BILAGOR EJ VERIFIERADE" in text
             if not text.startswith("Vårdcentral\n"):
                 raise RuntimeError("Avtalssidan saknar väntat innehåll")
+        elif url in SKANE_BROWSER:
+            f = f.with_name(f.stem + ".rendered.txt")
+            run = subprocess.run(["node", "render_sources.mjs", url],
+                                 capture_output=True, text=True, timeout=70)
+            if run.returncode:
+                raise RuntimeError(run.stderr.strip()[:400] or "Webbläsarkontrollen misslyckades")
+            text = run.stdout.strip()
+            if not text.startswith("SIDA\n") or len(text) < 250:
+                raise RuntimeError("Källan saknar väntat sidinnehåll")
         else:
             r = requests.get(url, timeout=30, headers=HEADERS)
             r.raise_for_status()
