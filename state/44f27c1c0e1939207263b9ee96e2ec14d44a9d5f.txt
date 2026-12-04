@@ -25,6 +25,9 @@ Nyheter
 /
 Nyhetslista
 Nyhetslista
+Idag 10:43
+Miljoner till innovativ kompetensutveckling
+Region Sörmland får nästan nio miljoner kronor för att utveckla virtuell kompetensutveckling inom bland annat akut omhändertagande och bemötande inom hälso- och sjukvården.
 16 november 10:27
 Unik kurs ska utbilda lerbyggare
 Lera som material trendar inom ekologiskt byggande och modern byggnadsvård. Åsa folkhögskola startar därför en kurs för att utbilda inom hantverksmässigt lerbygge.
@@ -52,9 +55,6 @@ Ett bollande mellan olika kliniker och verksamheter utan att någon tar huvudans
 27 oktober 12:25
 Regionstyrelsen i korthet 27 oktober
 Förslag om skattesats 2027 och inköp av datortomograf till Mälarsjukhuset. Några av dagens ärenden i regionstyrelsen.
-26 oktober 10:36
-Snart startar årets höstvaccinationer
-Vaccinationerna mot säsongens luftvägsvirus startar den 2 november. Först ut är de som är 75 år eller äldre.
 Föregående
 1
 2
@@ -84,6 +84,7 @@ augusti
 september
 oktober
 november
+december
 2025
 april
 maj

@@ -54,7 +54,6 @@ Läkemedelsberättelse (pdf)
 Läkemedelsgenomgång (pdf)
 Läkemedelsordination på akutmottagning (pdf)
 Läkemedelshantering i Cosmic för primärvården (pdf)
-Migrering Läkemedelslista från VAS till Cosmic (pdf)
 Märkning av läkemedel samt kontroll vid administrering(pdf)
 Nationella läkemedelslistan i Cosmic (pdf)
 Nutritionsprodukter - ordination och förskrivning (pdf)
@@ -588,7 +587,7 @@ Dokumentationsrutiner och arbetssätt för ÖNH(pdf)
 Pedagogiska hörselvården specifik dokumentation Cosmic(pdf)
 Hörcentralen specifik dokumentation Cosmic(pdf)(intern länk regionanställda)
 Uppdaterad:
-2026-12-02, 10:50
+2026-12-04, 12:18
 Publicerad:
 2024-02-06, 16:55
 Dela artikeln
