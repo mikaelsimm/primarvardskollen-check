@@ -35,7 +35,7 @@ try {
   const unique = [...new Map(content.links.map(link => [link.url, link])).values()]
     .sort((a, b) => a.url.localeCompare(b.url));
   const documents = unique.filter(link => /^https:\/\/vardgivarguiden\.se\/globalassets\/avtal\/avtalsomrade\/lov-vardval-stockholm\/vardcentral\/.*\.pdf(?:\?|$)/i.test(link.url));
-  if (!documents.length) throw Error("Inga avtalsbilagor hittades; kontrollen räknas inte som lyckad.");
+  if (!documents.length) throw Error(`Inga avtalsbilagor hittades; länkar ${unique.length}; PDF-exempel: ${unique.filter(link => /pdf/i.test(link.url)).slice(0, 8).map(link => link.url).join("; ")}`);
   const hashes = [];
   const failures = [];
   for (const link of documents) {
