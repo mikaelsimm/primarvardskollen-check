@@ -2,31 +2,17 @@
  "datum": "2026-12-04",
  "ändringar": [
   {
-   "url": "https://www.regeringen.se/remisser/",
-   "tillagt": [
-    "Remiss av promemorian Nationellt förbud mot PFAS i vissa konsumentprodukter, KN2026/01597",
-    "Publicerad",
-    "23 juli 2026",
-    "· Uppdaterad",
-    "03 december 2026",
-    "·",
-    "Remiss",
-    "från",
-    "Klimat- och näringslivsdepartementet"
-   ]
-  },
-  {
    "url": "https://samverkan.regionsormland.se/for-vardgivare/vardval-primarvard-halsoval/regelbok-for-vardval-vardcentral/",
    "tillagt": [
-    "YKQY",
-    "BTZS"
+    "JMD7",
+    "VSK3"
    ]
   },
   {
    "url": "https://regionsormland.se/halsa-vard/region-sormlands-ansvar-for-digitala-vardgivare/",
    "tillagt": [
-    "1WAX",
-    "PM7Z"
+    "U7NR",
+    "QTSS"
    ]
   }
  ],
@@ -80,7 +66,7 @@
   "OFÖRÄNDRAD | https://vardgivarwebben.norrbotten.se/sv/administration/vardadministrativa-rutiner/",
   "OFÖRÄNDRAD | https://vardgivarwebben.norrbotten.se/sv/kompetens-utveckling-forskning/allmanlakarkonsulterna--alk/",
   "OFÖRÄNDRAD | https://vardgivarwebben.norrbotten.se/sv/samverkan-och-avtal/kommunsamverkan/",
-  "OTILLGÄNGLIG | https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ | Sidan renderades inte: locator.waitFor: Timeout 20000ms exceeded.; URL https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/; titel Vårdcentral – vårdval Stockholm | Vårdgivarguiden; text Gå till huvudinnehåll\nGå till sidomeny\nGå till startsidan\n\nVårdgivarguiden\n\nSök\nMeny\nStart\nAvtal\nAktuella vårdavtalsområden A-Ö\nVårdcentral\nVårdcentral\n\nFör vårdgivare som har avtal ell",
+  "OTILLGÄNGLIG | https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ | Inga avtalsbilagor hittades; kontrollen räknas inte som lyckad.",
   "OFÖRÄNDRAD | https://www.regionstockholm.se/demokrati-politik/protokoll-och-handlingar/hitta-politiska-sammantradeshandlingar/namnder/primarvardsnamnden---moteshandlingar/",
   "OFÖRÄNDRAD | https://vardgivarguiden.se/nyheter/",
   "OFÖRÄNDRAD | https://vardinformationssystem.regionstockholm.se/huvudjournalsystemet-take-care/driftinformation/driftstorningar/",
@@ -91,7 +77,7 @@
   "OFÖRÄNDRAD | https://viss.nu/aktuellt",
   "OFÖRÄNDRAD | https://vardgivarguiden.se/avtal/samverkansomraden/samverkan-vid-utskrivning/om-lagen/",
   "OFÖRÄNDRAD | https://skr.se/halsaochsjukvard/ekonomiochavgiftersjukvard/riksavtalforutomlansvard.7875.html",
-  "ÄNDRAD | https://www.regeringen.se/remisser/",
+  "OFÖRÄNDRAD | https://www.regeringen.se/remisser/",
   "OFÖRÄNDRAD | https://www.riksdagen.se/sv/dokument-och-lagar/",
   "OFÖRÄNDRAD | https://www.ehalsomyndigheten.se/verksamhet/driftinformation/",
   "OFÖRÄNDRAD | https://www.inera.se/driftstatus",
