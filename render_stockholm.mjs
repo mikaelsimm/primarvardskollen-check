@@ -14,7 +14,7 @@ try {
   const page = await context.newPage();
   const response = await page.goto(target, { waitUntil: "domcontentloaded", timeout: 30000 });
   if (!response?.ok()) throw Error(`Sidan svarade HTTP ${response?.status() ?? "okänt"}`);
-  await page.getByRole("heading", { name: "Vårdcentral", exact: true }).first().waitFor({ timeout: 20000 }).catch(async error => {
+  await page.locator("main").waitFor({ timeout: 20000 }).catch(async error => {
     const title = await page.title();
     const excerpt = (await page.locator("body").innerText().catch(() => "")).slice(0, 900);
     throw Error(`Sidan renderades inte: ${error.message.split("\n")[0]}; URL ${page.url()}; titel ${title}; text ${excerpt}`);
