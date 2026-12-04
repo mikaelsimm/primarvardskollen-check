@@ -2,43 +2,70 @@
  "datum": "2026-12-04",
  "ändringar": [
   {
+   "url": "https://vardgivarwebben.norrbotten.se/sv/nyhetsarkiv-vardgivarwebben/",
+   "tillagt": [
+    "Antal träffar: 330 st",
+    "Behandlingsbladet nr 4 2026",
+    "04 dec. 2026",
+    "Nytt från Norrbottens läkemedelskommitté"
+   ]
+  },
+  {
+   "url": "https://vardgivarwebben.norrbotten.se/sv/nyhetsarkiv-vardgivarwebben/?category=10287",
+   "tillagt": [
+    "Antal träffar: 14 st",
+    "Behandlingsbladet nr 4 2026",
+    "04 dec. 2026",
+    "Nytt från Norrbottens läkemedelskommitté"
+   ]
+  },
+  {
    "url": "https://www.regeringen.se/remisser/",
    "tillagt": [
-    "Remiss av hemställan från Totalförsvarets plikt- och prövningsverk om ändringar i totalförsvarsdatalagen (2020:151) m.m., Fö2026/01331",
+    "Remiss av betänkandet Akademisk frihet – ansvar, uppdrag och stärkta förutsättningar för framtiden (SOU 2026:57), U2026/01630",
     "Publicerad",
-    "21 oktober 2026",
+    "03 november 2026",
+    "· Uppdaterad",
+    "04 december 2026",
+    "·",
+    "Remiss",
+    "från",
+    "Utbildningsdepartementet",
+    "Remiss av promemorian Nationellt förbud mot PFAS i vissa konsumentprodukter, KN2026/01597",
+    "Publicerad",
+    "23 juli 2026",
     "· Uppdaterad",
     "03 december 2026",
     "·",
     "Remiss",
     "från",
-    "Försvarsdepartementet"
+    "Klimat- och näringslivsdepartementet"
    ]
   },
   {
    "url": "https://samverkan.regionsormland.se/for-vardgivare/vardval-primarvard-halsoval/regelbok-for-vardval-vardcentral/",
    "tillagt": [
-    "EY75",
-    "GG36"
+    "ZV85",
+    "KEKB"
    ]
   },
   {
    "url": "https://regionsormland.se/halsa-vard/region-sormlands-ansvar-for-digitala-vardgivare/",
    "tillagt": [
-    "MUFK",
-    "2GZV"
+    "E5ZE",
+    "DG66"
    ]
   }
  ],
  "status": [
-  "OTILLGÄNGLIG | https://vardgivare.skane.se/uppdrag-avtal/lov/informationsmote-och-dialogmote/ | 403 Client Error: Forbidden for url: https://vardgivare.skane.se/uppdrag-avtal/lov/informationsmote-och-dialogmote/",
-  "OTILLGÄNGLIG | https://vardgivare.skane.se/kompetens-utveckling/nyheter/?archive=true | 403 Client Error: Forbidden for url: https://vardgivare.skane.se/kompetens-utveckling/nyheter/?archive=true",
+  "OTILLGÄNGLIG | https://vardgivare.skane.se/uppdrag-avtal/lov/informationsmote-och-dialogmote/ | HTTP 403",
+  "OTILLGÄNGLIG | https://vardgivare.skane.se/kompetens-utveckling/nyheter/?archive=true | HTTP 403",
   "OFÖRÄNDRAD | https://press.newsmachine.com/pressroom/archive/region-skane",
-  "OTILLGÄNGLIG | https://www.skane.se/politik-och-demokrati/politik/politiska-organ/primarvardsnamnden/ | 403 Client Error: Forbidden for url: https://www.skane.se/politik-och-demokrati/politik/politiska-organ/primarvardsnamnden/",
+  "OTILLGÄNGLIG | https://www.skane.se/politik-och-demokrati/politik/politiska-organ/primarvardsnamnden/ | HTTP 403",
   "OFÖRÄNDRAD | https://www.upphandlingsmyndigheten.se/hitta-lov-uppdrag/annonser/region-skane/vardcentral-i-halsoval-skane/",
-  "OTILLGÄNGLIG | https://vardgivare.skane.se/kompetens-utveckling/sakkunniggrupper/ako-skane/ | 403 Client Error: Forbidden for url: https://vardgivare.skane.se/kompetens-utveckling/sakkunniggrupper/ako-skane/",
-  "OTILLGÄNGLIG | https://vardgivare.skane.se/vardriktlinjer/lakemedel/skanelistan-med-bakgrundsmaterial/ | 403 Client Error: Forbidden for url: https://vardgivare.skane.se/vardriktlinjer/lakemedel/skanelistan-med-bakgrundsmaterial/",
-  "OTILLGÄNGLIG | https://driftinfo.skane.se/ | 403 Client Error: Forbidden for url: https://driftinfo.skane.se/",
+  "OTILLGÄNGLIG | https://vardgivare.skane.se/kompetens-utveckling/sakkunniggrupper/ako-skane/ | HTTP 403",
+  "OTILLGÄNGLIG | https://vardgivare.skane.se/vardriktlinjer/lakemedel/skanelistan-med-bakgrundsmaterial/ | HTTP 403",
+  "OTILLGÄNGLIG | https://driftinfo.skane.se/ | HTTP 403",
   "OFÖRÄNDRAD | https://regionblekinge.se/samverkan-blekinge/halsa/avtal-och-overenskommelser/halsoval-blekinge.html",
   "OFÖRÄNDRAD | https://regionblekinge.se/samverkan-blekinge/halsa/avtal-och-overenskommelser/halsoval-blekinge/allt-infor-ansokan-och-avtalsskrivning/uppdragsbeskrivning.html",
   "OFÖRÄNDRAD | https://regionblekinge.se/politik-och-demokrati/handlingar-och-protokoll.html",
@@ -71,16 +98,16 @@
   "OFÖRÄNDRAD | https://www.norrbotten.se/sv/demokrati-och-politik/beslut-i-korthet/",
   "OFÖRÄNDRAD | https://www.norrbotten.se/sv/demokrati-och-politik/halso-och-sjukvardsnamnden/",
   "OFÖRÄNDRAD | https://diariet.nll.se/",
-  "OFÖRÄNDRAD | https://vardgivarwebben.norrbotten.se/sv/nyhetsarkiv-vardgivarwebben/",
+  "ÄNDRAD | https://vardgivarwebben.norrbotten.se/sv/nyhetsarkiv-vardgivarwebben/",
   "OFÖRÄNDRAD | https://vardgivarwebben.norrbotten.se/sv/driftinformation-oversikt/",
   "OFÖRÄNDRAD | https://www.upphandlingsmyndigheten.se/hitta-lov-uppdrag/annonser/region-norrbotten/vardval-primarvard-norrbotten-2026/",
   "OFÖRÄNDRAD | https://vardgivarwebben.norrbotten.se/sv/vardriktlinjer/laboratoriemedicin/labbnytt/",
-  "OFÖRÄNDRAD | https://vardgivarwebben.norrbotten.se/sv/nyhetsarkiv-vardgivarwebben/?category=10287",
+  "ÄNDRAD | https://vardgivarwebben.norrbotten.se/sv/nyhetsarkiv-vardgivarwebben/?category=10287",
   "OFÖRÄNDRAD | https://vardgivarwebben.norrbotten.se/sv/vardriktlinjer/lakemedel/rekommenderade-lakemedel/",
   "OFÖRÄNDRAD | https://vardgivarwebben.norrbotten.se/sv/administration/vardadministrativa-rutiner/",
   "OFÖRÄNDRAD | https://vardgivarwebben.norrbotten.se/sv/kompetens-utveckling-forskning/allmanlakarkonsulterna--alk/",
   "OFÖRÄNDRAD | https://vardgivarwebben.norrbotten.se/sv/samverkan-och-avtal/kommunsamverkan/",
-  "BASLINJE | https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/",
+  "OFÖRÄNDRAD | https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/",
   "DELVIS KONTROLLERAD | https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ | Sidtext och länkar lästa; PDF-innehåll kunde inte verifieras",
   "OFÖRÄNDRAD | https://www.regionstockholm.se/demokrati-politik/protokoll-och-handlingar/hitta-politiska-sammantradeshandlingar/namnder/primarvardsnamnden---moteshandlingar/",
   "OFÖRÄNDRAD | https://vardgivarguiden.se/nyheter/",
