@@ -10,7 +10,7 @@ Ebola i Demokratiska Republiken Kongo, maj 2026- (Folkhälsomyndigheten)
 Du som önskar utskick av Smittkällan via e-post, mejla oss på
 smittskyddet@kronoberg.se
 Statistik gällande säsongsvirus 2026-2027
-Statistiken visar bekräftade fall av covid-19, influensa och RS-virus i Kronoberg, samt bekräftade fall av influensa per 100 000 invånare och vecka i Kronoberg och riket. Mellan vecka 35 2026 till vecka 25 2027 (uppdaterad 20261130).
+Statistiken visar bekräftade fall av covid-19, influensa och RS-virus i Kronoberg, samt bekräftade fall av influensa per 100 000 invånare och vecka i Kronoberg och riket. Mellan vecka 35 2026 till vecka 25 2027 (uppdaterad 20261207).
 Nationella läget för luftvägsvirus
 Luftvägsvirus lägesrapporter (Folkhälsomyndigheten)
 Nyhetsbrevet Smittkällan
@@ -82,4 +82,4 @@ E-post:
 cecilia.eriksson@kronoberg.se
 Telefon:
 0470-58 70 13
-Senast uppdaterad: 30 november 2026
+Senast uppdaterad: 7 december 2026
