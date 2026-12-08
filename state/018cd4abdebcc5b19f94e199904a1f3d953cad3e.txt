@@ -1,6 +1,6 @@
 Här hittar du information om pågående driftstörningar, planerat underhåll samt uppdateringar. Äldre meddelanden för respektive tjänst finns under rubriken Historik.
 Aktuellt
-Alla tjänster är i full drift.
+Alla tjänster är i full drift
 Historik
 Recepttjänsten
 Externa testmiljöer
