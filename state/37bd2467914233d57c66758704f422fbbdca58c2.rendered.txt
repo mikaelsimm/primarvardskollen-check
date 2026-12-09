@@ -47,26 +47,35 @@ Uppföljning
 Hälso- och sjukvårdsförvaltningen följer upp vårdgivare löpande. Uppföljningen sker bland annat genom analys och kontroll av inrapporterade verksamhetsdata, statistiska underlag, kvalitetsutfall, verksamhetsbesök och genom fördjupade uppföljningar.
 Uppföljning av vårdcentraler
 Om uppföljning av vårdavtal
+Hälso- och sjukvårdsförvaltningen i Region Stockholm följer upp hälso- och sjukvården på systemnivå, avtalsområden samt enskilda leverantörer.
 Ansök om avtal
 Vårdgivaren måste vara godkänd för att få driva verksamhet med ersättning från Region Stockholm, enligt Vårdval Stockholm. Kraven för att bli godkänd hittar du i förfrågningsunderlaget. Om ansökan godkänns tecknas ett avtal med Region Stockholm. Avtalet kan sägas upp om vårdgivaren inte lever upp till kraven.
 Ansökningar tas emot löpande. Vårdval Stockholm innebär fri etablering i regionen för de vårdgivare som godkänns. Inom vårdvalet finns inte något volymtak.
 Så ansöker du
+Vårdgivare kan ansöka om att starta vårdverksamhet inom ett antal vårdval. Här finns information om ansökningsprocessen.
 Ansökningsinbjudan som gäller från 1 mars 2026
 Ansökningsinbjudan vårdval vårdcentral
 Ansökan om godkännande
+Ifyllningsbar blankett för ansökan om godkännande enligt lag om valfrihetssystem, LOV. Gäller från 1 mars 2026.
 Ansökningsinbjudan som gäller från 1 mars 2025
 Ansökningsinbjudan vårdval vårdcentral
 Ansökan om godkännande
+Blankett för ansökan om godkännande enligt lag om valfrihetssystem, LOV. Gäller från 1 mars 2025.
 Bilagor till ansökan
 Bilagorna ska fyllas i och skickas in tillsammans med ansökningsblanketten:
 Kravlista – fysisk tillgänglighet avseende lokaler
+I dokumentet anges gällande krav på lokalens fysiska tillgänglighet. Redovisning av lokalens fysiska tillgänglighet ska bifogas ansökan om godkännande enligt LOV.
 Krav för att uppfylla god hygienisk standard i mottagningsverksamhet
+Kravlistan ska bifogas ansökan om vårdval Vårdcentral. Du kan spara och fylla i dokumentet direkt på datorn.
 Bilaga 8. Ansvarsförbindelse anslutning digitala tjänster och system
+Blanketten ska endast fyllas i och skickas in om underleverantör kommer att nyttjas för utförande av uppdraget.
 Inför driftstart
 Driftstart av vårdval
+Inför driftstart behöver hälso- och sjukvårdsförvaltningen kontrollera att du som vårdgivare är redo att starta vårdverksamhet. Nya vårdgivare behöver implementeras i eller anslutas till ett antal it-system för att kunna bedriva era uppdrag.
 Uppsägning av avtal
 Vårdgivaren äger rätt att säga upp avtalet till förtida upphörande. Uppsägningstiden är då minst sex månader.
 Avsluta avtal inom vårdval
+Här finns blankett för uppsägning samt information om hur avtal kan avslutas och ditt ansvar som vårdgivare om verksamheten upphör. Gäller alla former av vårdavtal.
 Kontakt för vårdgivare
 Kontaktpersoner för frågor om fakturering, ersättning, registrering, patientavgifter, asylsökande med mer, för vårdgivare.
 Ansökan
@@ -81,8 +90,11 @@ System och användarfunktioner
 Uppföljning
 Relaterad information
 Ansvarsfördelning gällande familje- och föräldrastöd
+Vid ohälsosamma matvanor, otillräcklig fysisk aktivitet, övervikt eller obesitas.
 Lokalt Smittskydds- och Strama-ansvariga
+Agerar som Smittskydd och Strama Stockholms lokala representanter i länet. De förmedlar information, kunskap och samordnar smittskydds- och stramaarbetet i primärvården.
 Lagen om samverkan vid utskrivning
+Samlad information om utvecklingsarbete och överenskommelse i Stockholms län med utgångspunkt i lag (2017:612) om samverkan för utskrivning från sluten hälso- och sjukvård.
 Vägledning - delegering korttidsboende LSS
 Viss – viss.nu
 Psykisk hälsa – Kunskapsstöd för vårdgivare
@@ -90,6 +102,8 @@ VIP – Nationella vård- och insatsprogram
 Vårdval Läkarinsatser i särskilda boenden för äldre
 Skyddade personuppgifter
 Patientavgifter
+Step-UP ger stöd i arbetet med psykisk ohälsa på vårdcentralen – Akademiskt primärvårdscentrum
+Information om Step-UP och utbildningar inom insatser för psykisk hälsa.
 Uppdaterad: 10 september 2026
 Faktagranskad: 6 februari 2026
 Redaktör: Josefin Johansson
@@ -107,6 +121,8 @@ Kontakt för vårdgivare
 Relaterad information
 LÄNKAR
 Start | https://vardgivarguiden.se/
+Avsluta avtal inom vårdval | https://vardgivarguiden.se/administration/verksamhetsadministration/administrera-ditt-avtal/avsluta-avtal/
+Om uppföljning av vårdavtal | https://vardgivarguiden.se/administration/verksamhetsadministration/uppfoljning/uppfoljning-av-vardavtal/
 Avtal | https://vardgivarguiden.se/avtal/
 Aktuella vårdavtalsområden A-Ö | https://vardgivarguiden.se/avtal/avtalsomrade/
 Förfrågningsunderlag | https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/#link1
@@ -121,13 +137,28 @@ Relaterad information | https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardva
 Vårdcentral | https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/#page-headline
 Ersättning för vårdcentralverksamhet | https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ersattning/
 Vårdcentral – listningsinformation | https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/listning/
+Driftstart av vårdval | https://vardgivarguiden.se/avtal/driftstart-verksamhet/
+Så ansöker du | https://vardgivarguiden.se/avtal/lov/avtal-vardval-lov/
+Lagen om samverkan vid utskrivning | https://vardgivarguiden.se/avtal/samverkansomraden/samverkan-vid-utskrivning/
+Ansökan om godkännande | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansokningsblankett-vardval-vardcentral.pdf
+Ansökan om godkännande | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansokningsblankett.pdf
 Ansökningsinbjudan vårdval vårdcentral | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansokningsinbjudan-vardval-vardcentral.pdf
 Ansökningsinbjudan vårdval vårdcentral | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansokningsinbjudan.pdf
+Bilaga 8. Ansvarsförbindelse anslutning digitala tjänster och system | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansvarsforbindelse-anslutning-digitala-tjanster-och-system.pdf
 Förlaga avtal – vårdcentral | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/forlaga-avtal.pdf
 Förlaga till avtal – vårdcentral | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/forlaga-till-avtal-vc.pdf
+Kravlista – fysisk tillgänglighet avseende lokaler | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/kravlista-fysisk-tillganglighet.pdf
+Krav för att uppfylla god hygienisk standard i mottagningsverksamhet | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/vardhygieniska-aspekter-inf-driftstart-hlm-m-basal-hemsjukvard.pdf
+Ansvarsfördelning gällande familje- och föräldrastöd | https://vardgivarguiden.se/kunskapsstod/halsoframjande-arbete/levnadsvanor/familjestodsprogram/ansvarsfordelning-familj-foraldrastod/
+Lokalt Smittskydds- och Strama-ansvariga | https://vardgivarguiden.se/kunskapsstod/smittskydd/amnesomraden/lokalt-smittskydds-och-stramaansvariga/
 BILAGOR
 BILAGOR EJ VERIFIERADE
+Ansökan om godkännande | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansokningsblankett-vardval-vardcentral.pdf
+Ansökan om godkännande | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansokningsblankett.pdf
 Ansökningsinbjudan vårdval vårdcentral | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansokningsinbjudan-vardval-vardcentral.pdf
 Ansökningsinbjudan vårdval vårdcentral | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansokningsinbjudan.pdf
+Bilaga 8. Ansvarsförbindelse anslutning digitala tjänster och system | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansvarsforbindelse-anslutning-digitala-tjanster-och-system.pdf
 Förlaga avtal – vårdcentral | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/forlaga-avtal.pdf
 Förlaga till avtal – vårdcentral | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/forlaga-till-avtal-vc.pdf
+Kravlista – fysisk tillgänglighet avseende lokaler | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/kravlista-fysisk-tillganglighet.pdf
+Krav för att uppfylla god hygienisk standard i mottagningsverksamhet | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/vardhygieniska-aspekter-inf-driftstart-hlm-m-basal-hemsjukvard.pdf

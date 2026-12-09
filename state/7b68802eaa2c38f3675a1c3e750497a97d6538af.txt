@@ -8,26 +8,26 @@ Sök efter grund- och ändringsförfattningar
 Sök efter publikationer
 Ange söktext
 Verksamhetsområde
-Tandvård
 Socialtjänst
 Hälso- och sjukvård
-Välj ämnesområde
 Tandvård
-Ekonomiskt bistånd
+Välj ämnesområde
 Barn och familj
 Äldre
-Funktionshinder
-Beredskap
-Psykisk ohälsa
-Läkemedel
-Våld- och brott
 Hjälpmedel
+Läkemedel
+Funktionshinder
+Psykisk ohälsa
 Dödsfall
 Donation
+Våld- och brott
 Covid-19
 Jämlik vård och omsorg
+Ekonomiskt bistånd
 Kvinnors hälsa
 Missbruk och beroende
+Tandvård
+Beredskap
 Välj årtal
 1982
 1987
@@ -59,78 +59,77 @@ Välj årtal
 2023
 2024
 2025
-2026
 Antal publikationer:
-468
-HSLF-FS 2026:44 Socialstyrelsens föreskrifter  om ändring i föreskrifterna och allmänna råden (HSLF-FS 2026:10) om krav för tillstånd för att bedriva viss tandvårdsverksamhet;
+392
+HSLF-FS 2025:3 Socialstyrelsens föreskrifter och allmänna råd om skyddat boende
 Artikelnummer:
-2026-12-10543
+2025-3-9460
 |
 Publicerad:
-2026-12-07
+2025-03-07
 Visa mer
-HSLF-FS 2026:45 Socialstyrelsens kungörelse om ändring i allmänna råden (SOSFS 2013:1) om ekonomiskt bistånd;
+Register över författningar m.m. som kungjorts i författningssamlingen under år 2024
 Artikelnummer:
-2026-12-10579
+2025-3-9464
 |
 Publicerad:
-2026-12-04
+2025-03-05
 Visa mer
-HSLF-FS 2026:41 Socialstyrelsens föreskrifter och allmänna råd om krav på delegering för ersättning inom det statliga tandvårdsstödet;
+Förteckning över den 1 januari 2025 gällande författningar m.m. som Socialstyrelsen beslutat
 Artikelnummer:
-2026-11-10541
+2025-2-9452
 |
 Publicerad:
-2026-11-25
+2025-02-18
 Visa mer
-HSLF-FS 2026:42 Socialstyrelsens föreskrifter om ändring i föreskrifterna (HSLF-FS 2025:51) om behörighet att utföra vissa arbetsuppgifter inom tandvården;
+HSLF-FS 2024:34 Socialstyrelsens föreskrifter om belopp för vård av utskrivningsklara patienter för år 2025
 Artikelnummer:
-2026-11-10542
+2024-12-9387
 |
 Publicerad:
-2026-11-25
+2024-12-19
 Visa mer
-HSLF-FS 2026:37 Rättsmedicinalverkets föreskrifter om riskutredning inför prövningen av uppskjuten villkorlig frigivning
+HSLF-FS 2024:23 Socialstyrelsens föreskrifter om ändring i föreskrifterna (HSLF-FS 2016:3) om socialnämndernas skyldighet att lämna statistiska uppgifter om insatser för barn och unga
 Artikelnummer:
-2026-11-10511
+2024-10-9283
 |
 Publicerad:
-2026-11-11
+2024-10-21
 Visa mer
-HSLF-FS 2026:36 Socialstyrelsens föreskrifter och allmänna råd om bostad med särskild service för vuxna enligt LSS
+HSLF-FS 2024: 21 Rättsmedicinalverkets föreskrifter om rättsintyg
 Artikelnummer:
-2026-11-10504
+2024-9-9238
 |
 Publicerad:
-2026-11-05
+2024-09-27
 Visa mer
-HSLF-FS 2026:35 Socialstyrelsens föreskrifter och allmänna råd om bostad med särskild service för barn eller ungdomar enligt LSS;
+HSLF-FS 2024:18 Socialstyrelsens föreskrifter om ändring i föreskrifterna (SOSFS 2009:30) om donation och tillvaratagande av vävnader och celler
 Artikelnummer:
-2026-11-10503
+2024-9-9208
 |
 Publicerad:
-2026-11-05
+2024-09-20
 Visa mer
-HSLF-FS 2026:34 Socialstyrelsens kungörelse om ändring i allmänna råden (SOSFS 2014:6) om handläggning av ärenden som gäller barn och unga
+HSLF-FS 2024:19 Socialstyrelsens föreskrifter om ändring i föreskrifterna och allmänna råden (SOSFS 2009:32) om användning av vävnader och celler i hälso- och sjukvården och vid klinisk forskning m.m.
 Artikelnummer:
-2026-9-10442
+2024-9-9209
 |
 Publicerad:
-2026-09-25
+2024-09-18
 Visa mer
-HSLF-FS 2026:31 Socialstyrelsens föreskrifter om ändring i föreskrifterna (HSLF-FS 2019:12) om undantag från kravet på tillstånd till genetisk undersökning vid allmän hälsoundersökning
+HSLF-FS 2024:9 Socialstyrelsens föreskrifter   om ändring i föreskrifterna (HSLF-FS 2023:33) om uppgiftsskyldighet till Socialstyrelsens patientregister
 Artikelnummer:
-2026-9-10412
+2024-5-9056
 |
 Publicerad:
-2026-09-03
+2024-05-13
 Visa mer
-HSLF-FS 2026:32 Socialstyrelsens föreskrifter om ändring i föreskrifterna (HLSF-FS 2019:13) om vilka sjukdomar som får spåras och diagnosticeras genom vävnadsprover i PKU-biobanken
+HSLF-FS 2024:7 Socialstyrelsens kungörelse om ändring i allmänna råden (SOSFS 2011:12) om grundläggande kunskaper hos personal som arbetar i socialtjänstens omsorg om äldre
 Artikelnummer:
-2026-9-10413
+2024-3-9002
 |
 Publicerad:
-2026-09-03
+2024-04-16
 Visa mer
 Sök konsoliderade föreskrifter och allmänna råd
 Rubrik

@@ -90,13 +90,54 @@ Använd filter
 Filtrera
 Prenumerera
 Totalt
-3362
+3365
 träffar.
 Ditt urval ger
 träffar av totalt
-3362
+3365
 Ta bort alla urval
 Ångra ta bort alla urval
+Remiss av förslag till FÖRORDNING om främjande av god affärssed gentemot konsumenter på både den fysiska och den digitala inre marknaden och om upphävande (med bilagor) och förslag till DIREKTIV om ändring av Europaparlamentets och rådets direktiv 2011/83/EU och 2002/58/EG vad gäller förenkling av vissa konsumentskyddsregler, Fi2026/02263
+Publicerad
+09 december 2026
+·
+Remiss
+från
+Finansdepartementet
+Remiss av Skatteverkets promemoria Begränsat uppgiftslämnande i inkomstdeklaration för vissa begränsat skattskyldiga personer, Fi2022/01950
+Publicerad
+09 december 2026
+·
+Remiss
+från
+Finansdepartementet
+Remiss av SOU 2026:54 Stärkt egendomsskydd i regeringsformen, Ju2026/01855
+Publicerad
+09 september 2026
+· Uppdaterad
+09 december 2026
+·
+Remiss
+från
+Justitiedepartementet
+Remiss av SOU 2026:41 Jämställdhet i en föränderlig tid – nuläge och vägar framåt, A2026/00661
+Publicerad
+03 september 2026
+· Uppdaterad
+09 december 2026
+·
+Remiss
+från
+Arbetsmarknadsdepartementet
+Remiss Ds 2026:18 Slutredovisning av tilläggsuppdraget om stärkt samverkan mellan socialtjänst och barn- och ungdomspsykiatri i brottsförebyggande syfte, S2026/01742
+Publicerad
+04 september 2026
+· Uppdaterad
+09 december 2026
+·
+Remiss
+från
+Socialdepartementet
 Remiss av Promemorian Kompletterande förslag till betänkandet En säkrare utrikesförvaltning (SOU 2025:94), UD2026/17402
 Publicerad
 18 november 2026
@@ -106,6 +147,13 @@ Publicerad
 Remiss
 från
 Utrikesdepartementet
+Remiss av Skatteverkets promemoria Finansiella företag ska lämna räkenskapsschema och skattemässiga justeringar till inkomstdeklarationen, Fi2024/01362
+Publicerad
+08 december 2026
+·
+Remiss
+från
+Finansdepartementet
 Remiss Ds 2026:24, Nationell lägesbild över tillgång och efterfrågan på läkemedel och medicintekniska produkter, Dnr S2026/02351
 Publicerad
 08 december 2026
@@ -140,42 +188,33 @@ Publicerad
 Remiss
 från
 Landsbygds- och infrastrukturdepartementet
-Remiss av SOU 2026:41 Jämställdhet i en föränderlig tid – nuläge och vägar framåt, A2026/00661
+Remiss av Förslag till Europaparlamentets och rådets förordning om europeisk standardisering och om upphävande av Europaparlamentets och rådets förordning (EU) nr 1025/2012, UD2026/15243
 Publicerad
-03 september 2026
+06 november 2026
 · Uppdaterad
 08 december 2026
 ·
 Remiss
 från
-Arbetsmarknadsdepartementet
-Remiss av SOU 2026:54 Stärkt egendomsskydd i regeringsformen, Ju2026/01855
+Utrikesdepartementet
+Remiss av hemställan från Totalförsvarets plikt- och prövningsverk om ändringar i totalförsvarsdatalagen (2020:151) m.m., Fö2026/01331
 Publicerad
-09 september 2026
+21 oktober 2026
 · Uppdaterad
 08 december 2026
 ·
 Remiss
 från
-Justitiedepartementet
-Remiss av SOU 2026:53 Parallella samhällsstrukturer – ett kunskapsunderlag för förbättrad integration och minskat utanförskap, A2026/00799
+Försvarsdepartementet
+Remiss av Europeiska kommissionens förslag till förordning om att fastställa ett ramverk för åtgärder i medlemsstater för att trygga bostäders överkomlighet och tillgänglighet, LI2026/01654
 Publicerad
-04 september 2026
+14 september 2026
 · Uppdaterad
-07 december 2026
+08 december 2026
 ·
 Remiss
 från
-Arbetsmarknadsdepartementet
-Remiss Ds 2026:19 Utökad tillsyn över barn vars föräldrar omfattas av aktivitetskrav enligt socialtjänstlagen, S2026/01741
-Publicerad
-04 september 2026
-· Uppdaterad
-07 december 2026
-·
-Remiss
-från
-Socialdepartementet
+Landsbygds- och infrastrukturdepartementet
 Remiss av SOU 2026:56 En lag om företagsansvar – Genomförande av EU-direktivet om tillbörlig aktsamhet för företag i fråga om hållbarhet, KN2026/01886
 Publicerad
 06 oktober 2026
@@ -185,15 +224,24 @@ Publicerad
 Remiss
 från
 Klimat- och näringslivsdepartementet
-Remiss av Förslag till Europaparlamentets och rådets förordning om europeisk standardisering och om upphävande av Europaparlamentets och rådets förordning (EU) nr 1025/2012, UD2026/15243
+Remiss Ds 2026:19 Utökad tillsyn över barn vars föräldrar omfattas av aktivitetskrav enligt socialtjänstlagen, S2026/01741
 Publicerad
-06 november 2026
+04 september 2026
 · Uppdaterad
 07 december 2026
 ·
 Remiss
 från
-Utrikesdepartementet
+Socialdepartementet
+Remiss av SOU 2026:53 Parallella samhällsstrukturer – ett kunskapsunderlag för förbättrad integration och minskat utanförskap, A2026/00799
+Publicerad
+04 september 2026
+· Uppdaterad
+07 december 2026
+·
+Remiss
+från
+Arbetsmarknadsdepartementet
 Remiss av Europeiska kommissionens förslag till ändring av yrkeskvalifikationsdirektivet och förslag till nytt direktiv om erkännande av kvalifikationer som innehas av tredjelandsmedborgare, UD2026/16705
 Publicerad
 05 november 2026
@@ -203,15 +251,6 @@ Publicerad
 Remiss
 från
 Utrikesdepartementet
-Remiss Ds 2026:18 Slutredovisning av tilläggsuppdraget om stärkt samverkan mellan socialtjänst och barn- och ungdomspsykiatri i brottsförebyggande syfte, S2026/01742
-Publicerad
-04 september 2026
-· Uppdaterad
-07 december 2026
-·
-Remiss
-från
-Socialdepartementet
 Remiss av promemorian Stärkt regelverk om rösträtt och valbarhet vid val till Europaparlamentet
 Publicerad
 30 november 2026
@@ -230,48 +269,3 @@ Publicerad
 Remiss
 från
 Utbildningsdepartementet
-Remiss av En reform av den statliga barn- och ungdomsvården, SOU 2026:52, S2026/01598
-Publicerad
-27 augusti 2026
-· Uppdaterad
-04 december 2026
-·
-Remiss
-från
-Socialdepartementet
-Remiss av promemorian Genomförande av ändringar i EU:s direktiv om utredning av olyckor inom sjötransportsektorn, LI2026/02098
-Publicerad
-03 december 2026
-·
-Remiss
-från
-Landsbygds- och infrastrukturdepartementet
-Remiss av departementspromemorian En anpassning av bestämmelser om kontroll i livsmedelskedjan till EU:s nya kontrollförordning, N2018/05674
-Publicerad
-25 april 2019
-· Uppdaterad
-03 december 2026
-·
-Remiss
-från
-Landsbygds- och infrastrukturdepartementet
-,
-Regeringen
-Remiss av hemställan från Totalförsvarets plikt- och prövningsverk om ändringar i totalförsvarsdatalagen (2020:151) m.m., Fö2026/01331
-Publicerad
-21 oktober 2026
-· Uppdaterad
-03 december 2026
-·
-Remiss
-från
-Försvarsdepartementet
-Remiss av promemorian Nationellt förbud mot PFAS i vissa konsumentprodukter, KN2026/01597
-Publicerad
-23 juli 2026
-· Uppdaterad
-03 december 2026
-·
-Remiss
-från
-Klimat- och näringslivsdepartementet
