@@ -4,7 +4,7 @@ Här kan du söka fram föreskrifter och allmänna råd och konsoliderade föres
 Det finns en sökfunktion för grund- och ändringsförfattningar som är de tryckta versionerna av författningarna. Längre ner på sidan finns också en sökfunktion för konsoliderade föreskrifter och allmänna råd.
 Konsoliderade föreskrifter och allmänna råd finns här om en föreskrift eller ett allmänt råd har ändrats sedan de först beslutades. Det är en sammanställning där alla ändringar som har gjorts har förts in i texten. Det innebär att du kan läsa hela den aktuella versionen på ett och samma ställe, utan att behöva läsa grundförfattningen och ändringsförfattningarna separat.
 Observera att det är den tryckta versionen (grund- och ändringsförfattningar) som gäller. Kontrollera därför alltid texten mot den tryckta versionen. Uppgifter om använda bemyndiganden och ikraftträdandebestämmelser finns också i den tryckta versionen.
-Sök efter grund- och ändringsförfattningar
+Föreskrifter och allmänna råd
 Sök efter publikationer
 Ange söktext
 Verksamhetsområde

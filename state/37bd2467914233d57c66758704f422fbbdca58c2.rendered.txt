@@ -96,12 +96,15 @@ Agerar som Smittskydd och Strama Stockholms lokala representanter i länet. De f
 Lagen om samverkan vid utskrivning
 Samlad information om utvecklingsarbete och överenskommelse i Stockholms län med utgångspunkt i lag (2017:612) om samverkan för utskrivning från sluten hälso- och sjukvård.
 Vägledning - delegering korttidsboende LSS
+Tydliggörande av ansvarsförhållanden för vårdgivare och andra aktörer vid korttidsboende för barn och ungdomar enligt LSS, (Lagen (1993:387) om stöd och service till vissa funktionshindrade).
 Viss – viss.nu
 Psykisk hälsa – Kunskapsstöd för vårdgivare
 VIP – Nationella vård- och insatsprogram
 Vårdval Läkarinsatser i särskilda boenden för äldre
+Gäller planerade och oplanerade medicinska bedömningar, utredningar och behandlingar för äldre. Ansökningshandlingar, godkända vårdgivare, rapporteringsanvisning och kontaktuppgifter.
 Skyddade personuppgifter
 Patientavgifter
+Här finns samlad information om patientavgifter inom Region Stockholm.
 Step-UP ger stöd i arbetet med psykisk ohälsa på vårdcentralen – Akademiskt primärvårdscentrum
 Information om Step-UP och utbildningar inom insatser för psykisk hälsa.
 Uppdaterad: 10 september 2026
@@ -121,10 +124,13 @@ Kontakt för vårdgivare
 Relaterad information
 LÄNKAR
 Start | https://vardgivarguiden.se/
+Patientavgifter | https://vardgivarguiden.se/administration/patientadministration/patientavgifter/
+Skyddade personuppgifter | https://vardgivarguiden.se/administration/patientadministration/patientnara-rutiner/skyddade-personuppgifter/
 Avsluta avtal inom vårdval | https://vardgivarguiden.se/administration/verksamhetsadministration/administrera-ditt-avtal/avsluta-avtal/
 Om uppföljning av vårdavtal | https://vardgivarguiden.se/administration/verksamhetsadministration/uppfoljning/uppfoljning-av-vardavtal/
 Avtal | https://vardgivarguiden.se/avtal/
 Aktuella vårdavtalsområden A-Ö | https://vardgivarguiden.se/avtal/avtalsomrade/
+Vårdval Läkarinsatser i särskilda boenden för äldre | https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/lakarinsatser-i-sarskilda-boenden-for-aldre/
 Förfrågningsunderlag | https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/#link1
 Uppdrag och målgrupp | https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/#link2
 Listning | https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/#link3
@@ -148,6 +154,7 @@ Bilaga 8. Ansvarsförbindelse anslutning digitala tjänster och system | https:/
 Förlaga avtal – vårdcentral | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/forlaga-avtal.pdf
 Förlaga till avtal – vårdcentral | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/forlaga-till-avtal-vc.pdf
 Kravlista – fysisk tillgänglighet avseende lokaler | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/kravlista-fysisk-tillganglighet.pdf
+Vägledning - delegering korttidsboende LSS | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/vagledning-delegering-korttidsboende-lss.pdf
 Krav för att uppfylla god hygienisk standard i mottagningsverksamhet | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/vardhygieniska-aspekter-inf-driftstart-hlm-m-basal-hemsjukvard.pdf
 Ansvarsfördelning gällande familje- och föräldrastöd | https://vardgivarguiden.se/kunskapsstod/halsoframjande-arbete/levnadsvanor/familjestodsprogram/ansvarsfordelning-familj-foraldrastod/
 Lokalt Smittskydds- och Strama-ansvariga | https://vardgivarguiden.se/kunskapsstod/smittskydd/amnesomraden/lokalt-smittskydds-och-stramaansvariga/
@@ -161,4 +168,5 @@ Bilaga 8. Ansvarsförbindelse anslutning digitala tjänster och system | https:/
 Förlaga avtal – vårdcentral | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/forlaga-avtal.pdf
 Förlaga till avtal – vårdcentral | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/forlaga-till-avtal-vc.pdf
 Kravlista – fysisk tillgänglighet avseende lokaler | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/kravlista-fysisk-tillganglighet.pdf
+Vägledning - delegering korttidsboende LSS | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/vagledning-delegering-korttidsboende-lss.pdf
 Krav för att uppfylla god hygienisk standard i mottagningsverksamhet | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/vardhygieniska-aspekter-inf-driftstart-hlm-m-basal-hemsjukvard.pdf
