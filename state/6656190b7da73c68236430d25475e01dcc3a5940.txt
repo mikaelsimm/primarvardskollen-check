@@ -7,8 +7,10 @@ Tid:
 Plats:
 Anslag av protokoll
 Regionfullmäktige
-Mötesdatum:
-Anslås:
+Mötesdatum: 2026-11-25--26
+Anslås: 2026-12-11
+Anslaget till och med: 2027-01-05
+Läs protokoll
 Regionstyrelsen
 Mötesdatum:
 Anslås:

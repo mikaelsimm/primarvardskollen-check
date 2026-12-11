@@ -373,6 +373,7 @@ Bilagor
 Bilaga Basdata (pdf)
 Frågeformulär levnadsvanor Cosmic (pdf)
 Frågeformulär Levnadsvanor- engelsk version
+Frågeformulär vid misstänkt urinvägsinfektion (pdf)
 Spirometri - lungfunktionsmätning (pdf)
 En väg in
 Administrativ rutin EVI (pdf)
@@ -588,7 +589,7 @@ Dokumentationsrutiner och arbetssätt för ÖNH(pdf)
 Pedagogiska hörselvården specifik dokumentation Cosmic(pdf)
 Hörcentralen specifik dokumentation Cosmic(pdf)(intern länk regionanställda)
 Uppdaterad:
-2026-12-10, 12:44
+2026-12-11, 12:08
 Publicerad:
 2024-02-06, 16:55
 Dela artikeln
