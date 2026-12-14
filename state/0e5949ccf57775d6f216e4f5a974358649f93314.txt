@@ -1,13 +1,18 @@
 Nyheter och driftinformation
+MittVaccin
+Driftunderhåll
+Genomförs:
+15 december 2026 20:30
+Kategori: 	 Driftinformation
+Uppdaterade riktlinjer och vaccinval för pneumokockvaccination
+Riktlinjen för pneumokockvaccination har uppdaterats med anledning av det nya nationella upphandlingsavtalet från den 1 december 2026 och Folkhälsomyndighetens reviderade rekommendationer den 4 december 2026.
+Publicerad:
+14 december 2026
+Kategori: 	 Smittskydd
 Driftunderhåll Behörighetsportalen
 Planerat driftunderhåll för Behörighetsportalen tisdagen den 15 december klockan 11:30- 13:30.
 Genomförs:
 11 december 2026 00:00 - 15 december 2026 14:00
-Kategori: 	 Driftinformation
-Inloggningsproblem Cosmic
-Driftstörning
-Genomförs:
-10 december 2026 21:00
 Kategori: 	 Driftinformation
 DC-nytt: Nya koagulationsinstrument och remissrutiner
 Klinisk kemi och transfusionsmedicin informerar om övergång till nya koagulationsinstrument och reagens samt nya remissrutiner vid blodgruppering och förenlighetsprövning (BAS-test)/blodrekvisition.
@@ -44,9 +49,5 @@ Från och med 20 oktober görs en metodförändring för F-Kalprotektin i syfte 
 Publicerad:
 19 oktober 2026
 Kategori: 	 Diagnostiskt centrum
-Gemensamt arbete för digital patientinformation
-Region Kalmar län ska under de kommande åren införa digitala kallelser. Det innebär bland annat att mycket av den patientinformation som idag finns på papper, måste digitaliseras och publiceras på 1177.se.
-Publicerad:
-12 oktober 2026
 Visa fler
 Visa kategori
