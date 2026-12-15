@@ -1,4 +1,14 @@
 Nyheter och driftinformation
+Pascal
+Driftinformation
+Genomförs:
+15 december 2026 00:00
+Kategori: 	 Driftinformation
+Inloggning Cosmic - ÅTGÄRDAT
+Driftstörnning
+Genomförs:
+15 december 2026 00:00
+Kategori: 	 Driftinformation
 MittVaccin
 Driftunderhåll
 Genomförs:
@@ -39,15 +49,5 @@ Inför stundande helgdagar i samband med jul, nyår och trettonhelgen ändrar Ap
 Publicerad:
 09 november 2026
 Kategori: 	 Läkemedel
-Nya rutiner för anmälan av vattkoppor och RS-virusinfektion
-Från och med den 1 november 2026 blir vattkoppor och RS-virusinfektion anmälningspliktiga sjukdomar. Samtidigt ändras anmälningsrutinerna för influensa och covid-19.
-Publicerad:
-22 oktober 2026
-Kategori: 	 Smittskydd
-DC-nytt: Metodjustering och ny analys i Oskarshamn
-Från och med 20 oktober görs en metodförändring för F-Kalprotektin i syfte att harmonisera med andra laboratorier i landet.  Snart kommer P-NT-proBNP att analyseras även i Oskarshamn, utöver de befintliga analysmöjligheterna i Kalmar och Västervik.
-Publicerad:
-19 oktober 2026
-Kategori: 	 Diagnostiskt centrum
 Visa fler
 Visa kategori
