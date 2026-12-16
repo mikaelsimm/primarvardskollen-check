@@ -12,8 +12,10 @@ Anslås: 2026-12-11
 Anslaget till och med: 2027-01-05
 Läs protokoll
 Regionstyrelsen
-Mötesdatum:
-Anslås:
+Mötesdatum: 2026-12-10
+Anslås: 2026-12-16
+Anslaget till och med: 2027-01-07
+Läs protokoll
 Regionstyrelsens personalutskott
 Mötesdatum: 2026-11-10
 Anslås: 2026-11-30
@@ -25,10 +27,8 @@ Anslås: 2026-12-07
 Anslaget till och med: 2026-12-23
 Läs protokoll
 Kollektivtrafiknämnden
-Mötesdatum: 2026-11-12
-Anslås: 2026-11-17
-Anslaget till och med: 2026-12-11
-Läs protokoll
+Mötesdatum:
+Anslås:
 Regionala utvecklingsnämnden
 Mötesdatum: 2026-11-11
 Anslås: 2026-11-24

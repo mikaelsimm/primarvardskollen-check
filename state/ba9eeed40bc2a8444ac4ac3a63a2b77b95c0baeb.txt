@@ -11,6 +11,9 @@ Välj år
 2020
 Månad
 Välj månad
+2026-12-16
+Uppdaterat: Covid-19 - akut sjukdom
+Kunskapsstödet har reviderats utifrån aktuella rekommendationer och kunskapsläget 2026.
 2026-12-02
 Uppdaterat: Adhd hos vuxna
 I uppdateringen av kunskapsstödet  Adhd hos vuxna   framgår att stöd och behandling bör erbjudas så tidigt som möjligt, även innan eventuell diagnos.
@@ -32,7 +35,4 @@ Kunskapsstödet  Njursjukdom – nedsatt njurfunktion och/eller albuminuri   byt
 2026-06-30
 Nytt: Diabetes hos vuxna och Diabetes typ 2
 Kunskapsstödet Diabetes hos vuxna har ersatts med två nya:  Diabetes hos vuxna - utredning och diagnostik   och  Diabetes typ 2 – behandling och uppföljning.
-2026-06-22
-Uppdaterat: Stressrelaterad psykisk ohälsa
-Diagnoskoden  Utmattningssyndrom   utgår ur den nya uppdaterade sjukdomsklassifikationen ICD-11 som implementeras i svenska vårdsystem 2028. Det innebär att den kliniska bilden behöver klassificeras på annat sätt.
 Skriv ut sidan
