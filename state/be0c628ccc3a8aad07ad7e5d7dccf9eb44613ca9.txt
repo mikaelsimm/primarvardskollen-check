@@ -57,7 +57,7 @@ Kontakt jourtid (intern länk)
 Postadress:
 Växjö sjukhus, 351 85 Växjö
 Besöksadress:
-Värendsgatan 8, plan 4, Växjö sjukhus
+Strandvägen 8, plan 3, Växjö sjukhus
 Christian Blomkvist
 Smittskyddsläkare
 E-post:
@@ -82,4 +82,4 @@ E-post:
 cecilia.eriksson@kronoberg.se
 Telefon:
 0470-58 70 13
-Senast uppdaterad: 14 december 2026
+Senast uppdaterad: 16 december 2026
