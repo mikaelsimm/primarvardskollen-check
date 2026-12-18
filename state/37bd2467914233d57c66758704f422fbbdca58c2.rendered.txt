@@ -56,11 +56,9 @@ Vårdgivare kan ansöka om att starta vårdverksamhet inom ett antal vårdval. H
 Ansökningsinbjudan som gäller från 1 mars 2026
 Ansökningsinbjudan vårdval vårdcentral
 Ansökan om godkännande
-Ifyllningsbar blankett för ansökan om godkännande enligt lag om valfrihetssystem, LOV. Gäller från 1 mars 2026.
 Ansökningsinbjudan som gäller från 1 mars 2025
 Ansökningsinbjudan vårdval vårdcentral
 Ansökan om godkännande
-Blankett för ansökan om godkännande enligt lag om valfrihetssystem, LOV. Gäller från 1 mars 2025.
 Bilagor till ansökan
 Bilagorna ska fyllas i och skickas in tillsammans med ansökningsblanketten:
 Kravlista – fysisk tillgänglighet avseende lokaler
@@ -129,16 +127,12 @@ Vårdcentral | https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockho
 Ersättning för vårdcentralverksamhet | https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ersattning/
 Vårdcentral – listningsinformation | https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/listning/
 Så ansöker du | https://vardgivarguiden.se/avtal/lov/avtal-vardval-lov/
-Ansökan om godkännande | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansokningsblankett-vardval-vardcentral.pdf
-Ansökan om godkännande | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansokningsblankett.pdf
 Ansökningsinbjudan vårdval vårdcentral | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansokningsinbjudan-vardval-vardcentral.pdf
 Ansökningsinbjudan vårdval vårdcentral | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansokningsinbjudan.pdf
 Förlaga avtal – vårdcentral | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/forlaga-avtal.pdf
 Förlaga till avtal – vårdcentral | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/forlaga-till-avtal-vc.pdf
 BILAGOR
 BILAGOR EJ VERIFIERADE
-Ansökan om godkännande | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansokningsblankett-vardval-vardcentral.pdf
-Ansökan om godkännande | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansokningsblankett.pdf
 Ansökningsinbjudan vårdval vårdcentral | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansokningsinbjudan-vardval-vardcentral.pdf
 Ansökningsinbjudan vårdval vårdcentral | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansokningsinbjudan.pdf
 Förlaga avtal – vårdcentral | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/forlaga-avtal.pdf

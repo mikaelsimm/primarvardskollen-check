@@ -3,8 +3,13 @@ Nyhetsarkiv vårdgivarwebben
 Nyhetsarkiv vårdgivarwebben
 Filtrerat på:
 Rensa filter
-Antal träffar: 332 st
+Antal träffar: 334 st
 Sökresultat
+Julens nummer av Labbnytt!
+17 dec. 2026
+Julhälsningar från hjälpmedelsverksamheten
+17 dec. 2026
+Ett stort tack till alla förskrivare för ert engagemang och samarbete under året!
 Utvärdering visar framsteg och utvecklingsbehov i kunskapsstyrningen
 16 dec. 2026
 Kunskapsstöden upplevs som relevanta och tillförlitliga och bidrar till förändrade arbetssätt i vården. Samtidigt varierar genomslaget och kopplingen mellan behov, införande och uppföljning behöver stärkas. Det visar en utvärdering av nationellt system för kunskapsstyrning hälso- och sjukvård.
@@ -58,9 +63,3 @@ Dessa restar fram till sommaren 2027
 Säkerhetsinformation gällande risk för läckage på ventilerade lock från VWR
 05 nov. 2026
 Detta är rapporterat läckage från ventilerade lock. Sannolikheten för att detta problem ska inträffa är låg. Beskriver åtgärder gällande hantering av denna produkt då det kan innebära en potentiell säkerhetsrisk.
-Nu närmar sig årets luftvägsvirussäsong
-03 nov. 2026
-Dags att uppdatera er gällande smittförebyggande rutiner i vård och omsorg.
-Säkerhetsinformation gällande vissa invasiva tryckmätningsset från CODAN
-03 nov. 2026
-CODAN har utfärdat ett säkerhetsmeddelande avseende vissa invasiva tryckmätningsset med tryckgivare i Xtrans®- och DPT-6000-serien med 3 ml/h flushsystem från CODAN. Berörda produkter är tillverkade mellan mars och augusti 2026.

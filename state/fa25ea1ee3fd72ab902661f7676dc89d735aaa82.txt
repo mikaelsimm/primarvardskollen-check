@@ -210,6 +210,11 @@ mikael stamming
 17
 Ladda mer
 Ladda mindre
+Ny chatbot gör det enklare för företag att hitta stöd
+Pressmeddelande
+17 dec. 2026 09:32
+Företag som söker finansiering, rådgivning eller stöd för utveckling möts ofta av ett stort utbud som är svårt att överblicka. Nu lanserar Region Skåne en ny
+AI-baserad chatbot som hjälper företag att hitta rätt utifrån sina behov.
 Region Skåne tog emot energiministern
 Pressmeddelande
 16 dec. 2026 14:09
@@ -367,11 +372,6 @@ Pressmeddelande
 På mandatperiodens första regionfullmäktigemöte valdes bland annat en ny ordförande i regionfullmäktige och en ny
 regionstyrelse. Dessutom klubbades Region Skånes delårsrapport för 2026. Resultatet för januari–augusti i år uppgår till 967
 miljoner kronor, vilket är 342 miljoner kronor sämre än budget.
-Ny vårdinformationsmiljö: alternativet från Oracle avslutas
-Pressmeddelande
-15 okt. 2026 12:01
-Sedan införandet av SDV stoppades i våras har tre handlingsalternativ för ny vårdinformationsmiljö analyserats. Idag har regionstyrelsen i enighet beslutat
-att avsluta arbetet med alternativet ”Nästa generations vårdinformationsmiljö från Oracle”. Samtidigt fortsätter analysen av de två återstående alternativen.
 Visa fler
 Visa alla
 Pressmeddelanden
@@ -379,7 +379,7 @@ Nyheter
 Blogginlägg
 Alla år
 2026
-143
+144
 2025
 141
 2024
