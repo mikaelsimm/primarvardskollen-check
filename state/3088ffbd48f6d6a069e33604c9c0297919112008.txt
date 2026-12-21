@@ -1,34 +1,90 @@
 Regeringsuppdrag
 Regeringen ger uppdrag till oss som rör vårt verksamhetsområde. Uppdragen får vi genom ett årligt regleringsbrev men även löpande under året. Vi får också möjlighet att lämna synpunkter på regeringens och andra myndigheters förslag till nya och ändrade regler.
-Visa alla regeringsuppdrag
-Etablera den nationella digitala infrastrukturen för data inom hälsa, vård och omsorg
-Regeringen har gett E-hälsomyndigheten i uppdrag att fortsätta genomföra och vidareutveckla den nationella digitala infrastrukturen (NDI) för hälso- och sjukvård, tandvård och socialtjänst i enlighet med den genomförandeplan myndigheten redovisade den 12 december 2025.
-E-hälsomyndigheten ska:
-vidareutveckla en robust och säker infrastruktur för digital identitet och behörighet,
-fortsätta stödja aktörer och leverantörer i anslutningen till NDI,
-fortsätta ge juridiskt stöd och vägledning för användningen av hälsodata,
-etablera statliga robusta och säkra tillgångstjänster för patienter och hälso- och sjukvårdspersonal,
-analysera hur vårdgivare ska kunna tillhandahålla tillgångstjänster för hälso- och sjukvårdspersonal.
-E-hälsomyndigheten ska även:
-bidra till att Sverige kan uppfylla kraven i Europaparlamentets och rådets förordning om det europeiska hälsodataområdet,
-vidta nödvändiga förberedelser för att vara nationell kontaktpunkt för primäranvändning enligt EHDS-förordningen,
-tillhandahålla ett robust och säkert system för att skicka och ta emot e-recept och patientöversikter från övriga medlemsstater,
-ta hänsyn till att utvecklingen inom EU beaktas och till relevanta krav på informations- och cybersäkerhet,
-säkerställa att den digitala infrastrukturen utformas, så att digitala tjänster och användargränssnitt kan tillhandahållas i enlighet med krav på digital tillgänglighet,
-samverka med Myndigheten för digital förvaltning (Digg), Integritetsskyddsmyndigheten, Socialstyrelsen och Inspektionen för vård och omsorg,
-samtala med regioner, kommuner, Inera samt andra relevanta systemleverantörer och aktörer,
-bistå utredningen med uppdrag att möjliggöra en nationell digital infrastruktur för hälsodata.
+Pågående och avslutade uppdrag
+Pågående
+Avslutade
+Sök efter
+Sök
+Öppna filter
+År för slutredovisning
+2028 (2)
+2027 (12)
+2026 (8)
+Rensa filter
+22 träffar
+Senaste
+Senaste
+A-Ö
+Ö-A
+Kvalitetssäkra E‑hälsomyndighetens innehåll på Verksamt.se
+E-hälsomyndigheten ska förenkla för företag genom att under 2026–2028 uppdatera, kvalitetssäkra och förvalta myndighetens innehåll på den myndighetsgemensamma webbplatsen verksamt.se.
 Slutredovisas:
-16 december 2026
-Uppdrag att etablera den nationella digitala infrastrukturen för data inom hälsa, vård och omsorg (regeringen.se)
-Tidigare uppdrag 3: Etableringen av en nationell digital infrastruktur i hälso- och sjukvården
-Tidigare uppdrag 2: Fördjupad analys av grunderna för en nationell digital infrastruktur
-Tidigare uppdrag 1: Förslag till färdplan för genomförandet av en nationell digital infrastruktur för hälso- och sjukvården
-Slutredovisning
-Uppdrag att etablera den nationella digitala infrastrukturen för data inom hälsa, vård och omsorg - Slutredovisning.pdf
+31 december 2028
+Regleringsbrev för 2026
+(extern webbplats, öppnas i nytt fönster)
+Nationell lägesbild över tillgången till läkemedel
+Läkemedelsverket och E-hälsomyndigheten har i uppdrag att gemensamt förbereda ett system för att ta fram en nationell lägesbild över tillgång och efterfrågan för läkemedel.
+I uppdraget ingår bland annat att förbereda för en framtida daglig inrapportering av information om försäljning och lager av humanläkemedel från partihandel och öppenvårdsapotek.
+Myndigheterna analyserar konsekvenser av att inkludera veterinärmedicinska läkemedel i informationsinsamlingen och utreda hur informationsinsamlingen ska ske för vårdgivare som sköter läkemedelsförsörjningen till sjukhus i egen regi.
+Slutredovisas:
+29 februari 2028
+Delredovisning
+Plan för fortsatt arbete med nationell lägesbild över tillgången till läkemedel (2026).pdf
 PDF
-(1.79 MB)
+(224.13 KB)
 Publicerad:
-17 december 2026
+6 oktober 2026
+Nationell lägesbild över tillgången till läkemedel – delredovisning
+PDF
+(408.08 KB)
+Publicerad:
+24 februari 2026
+Plan för fortsatt arbete med nationell lägesbild (2025).pdf
+PDF
+(240.25 KB)
+Publicerad:
+17 september 2025
+Delredovisning av uppdrag om förberedelser för framtagandet av en nationell lägesbild.pdf
+PDF
+(143.09 KB)
+Publicerad:
+28 februari 2025
+Plan för fortsatt arbete med nationell lägesbild (2024).pdf
+PDF
+(332.54 KB)
+Publicerad:
+30 september 2024
+Säkerställa reservlösningar för förskrivning och expediering av läkemedel
+Regeringen har gett E-hälsomyndigheten, Läkemedelsverket och Tandvårds- och läkemedelsförmånsverket i uppdrag att utreda och lämna förslag på hur förskrivning och utlämning från apotek under fredstida kris, höjd beredskap och ytterst krig, ska göras möjlig, när tillgång till E-hälsomyndighetens register, system och tjänster saknas.
+I uppdraget ingår att lämna förslag som kan möjliggöra expedition av recept utan tillgång till E‑hälsomyndighetens register, system och tjänster. Inom ramen för uppdraget ska myndigheterna särskilt utreda och lämna förslag på:
+hur kostnader för läkemedel och förbrukningsartiklar inom förmånen ska hanteras, inklusive vilken påverkan det får på patientens utgifter och betalningsförmedlingen från regionerna till öppenvårdsapoteken och hur det ska kunna fullföljas vid driftsstörningar,
+hur öppenvårdsapoteken ska hantera periodensvara-systemet i dessa situationer, till exempel om och när öppenvårdsapotek ska kunna frångå periodens vara-systemet vid både inköp och följande försäljning till privatperson,
+hur öppenvårdsapoteken ska kunna ta del av uppgifter om befintliga elektroniska recept och information från högkostnadsdatabasen,
+hur registrering av uppgifter kopplat till expedition av läkemedel och förbrukningsartiklar kan ske när kommunikationen mellan apotek och E‑hälsomyndigheten är ofullständig, och
+hur E‑hälsomyndigheten vid driftstörningar ska kunna fullgöra sitt uppdrag att tillhandahålla uppgifter till läkemedelsregistret och läkemedelsstatistik.
+Uppdraget till myndigheterna omfattar inte förskrivning och expediering av dosdispenserade läkemedel.
+Myndigheterna ska vid behov lämna nödvändiga författningsförslag.
+Myndigheterna ska senast den 1 oktober 2026 och den 10 februari 2027 lämna en muntlig delredovisning av uppdraget till Regeringskansliet (Socialdepartementet).
+Slutredovisas:
+30 november 2027
+Om uppdraget (regeringen.se)
+(extern webbplats, öppnas i nytt fönster)
+Införa möjlighet för apotek att erbjuda farmaceutiska tjänster
+E-hälsomyndigheten har, tillsammans med Tandvårds- och läkemedelsförmånsverket (TLV), fått uppdraget att utreda hur en långsiktig och permanent lösning för farmaceutiska tjänster ska kunna införas på öppenvårdsapotek.
+E-hälsomyndighetens uppdrag är att föreslå en teknisk lösning för ett permanent system med farmaceutiska tjänster. Vid behov ska myndigheten också ta fram ett författningsförslag för att samla in uppgifter för utbetalning av medel för sådana tjänster.
+TLV och E-hälsomyndigheten ska senast den 28 februari 2027 delredovisa förslaget till långsiktig lösning för farmaceutiska tjänster.
+Slutredovisas:
+30 november 2027
+Regeringens pressmeddelande
+(extern webbplats, öppnas i nytt fönster)
+Analysera hur staten kan skapa bättre förutsättningar för ett mer effektivt system för nationella kvalitetsregister
+Socialstyrelsen och E‑hälsomyndigheten har i uppdrag att analysera och lämna förslag på hur staten kan skapa bättre förutsättningar för en mer ändamålsenlig och resurseffektiv ordning för nationella kvalitetsregister (NKR). Socialstyrelsen ska samordna arbetet.
+Socialstyrelsen ska i samverkan med E‑hälsomyndigheten analysera om nationella kvalitetsregister används på det sätt som lagstiftningen avser. Myndigheterna ska bland annat bedöma om dagens system fortfarande är den mest effektiva lösningen eller om vissa behov bör tillgodoses på andra sätt.
+Slutredovisas:
+29 november 2027
+Beslutsdokument (regeringen.se)
+(extern webbplats, öppnas i nytt fönster)
+Regeringens pressmeddelande
+(extern webbplats, öppnas i nytt fönster)
 Senast uppdaterad:
-17 december 2026
+15 december 2025

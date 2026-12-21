@@ -90,13 +90,99 @@ Använd filter
 Filtrera
 Prenumerera
 Totalt
-3372
+3374
 träffar.
 Ditt urval ger
 träffar av totalt
-3372
+3374
 Ta bort alla urval
 Ångra ta bort alla urval
+Remiss av SOU 2026:65 Verktyg för en mer likvärdig resursfördelning – förslag för gymnasieskolan och anpassade gymnasieskolan, U2026/01837
+Publicerad
+27 november 2026
+· Uppdaterad
+21 december 2026
+·
+Remiss
+från
+Utbildningsdepartementet
+Remiss av Promemorian Kompletterande förslag till betänkandet En säkrare utrikesförvaltning (SOU 2025:94), UD2026/17402
+Publicerad
+18 november 2026
+· Uppdaterad
+18 december 2026
+·
+Remiss
+från
+Utrikesdepartementet
+Remiss av förslag till Europaparlamentets och rådets förordning om fastställande av regler för produktöverensstämmelse, ackreditering och marknadskontroll (European Product Act), UD2026/19131
+Publicerad
+18 december 2026
+·
+Remiss
+från
+Utrikesdepartementet
+Remiss av Europeiska kommissionens förslag till Förordningen om ett ramverk för åtgärder för att stärka EU:s kvantekosystem (Kvantakten), KN2026/02390
+Publicerad
+18 december 2026
+·
+Remiss
+från
+Klimat- och näringslivsdepartementet
+Remiss av SOU 2026:56 En lag om företagsansvar – Genomförande av EU-direktivet om tillbörlig aktsamhet för företag i fråga om hållbarhet, KN2026/01886
+Publicerad
+06 oktober 2026
+· Uppdaterad
+18 december 2026
+·
+Remiss
+från
+Klimat- och näringslivsdepartementet
+Remiss av SOU 2026:41 Jämställdhet i en föränderlig tid – nuläge och vägar framåt, A2026/00661
+Publicerad
+03 september 2026
+· Uppdaterad
+18 december 2026
+·
+Remiss
+från
+Arbetsmarknadsdepartementet
+Remiss av Förslag till Europaparlamentets och rådets förordning om europeisk standardisering och om upphävande av Europaparlamentets och rådets förordning (EU) nr 1025/2012, UD2026/15243
+Publicerad
+06 november 2026
+· Uppdaterad
+18 december 2026
+·
+Remiss
+från
+Utrikesdepartementet
+Remiss av Boverkets rapport 2026:19 En gemensam väg för PBL-ärenden, kompletterande författningsförslag, LI2026/01166
+Publicerad
+02 september 2026
+· Uppdaterad
+18 december 2026
+·
+Remiss
+från
+Landsbygds- och infrastrukturdepartementet
+Remiss av Europeiska kommissionens förslag till ändring av yrkeskvalifikationsdirektivet och förslag till nytt direktiv om erkännande av kvalifikationer som innehas av tredjelandsmedborgare, UD2026/16705
+Publicerad
+05 november 2026
+· Uppdaterad
+18 december 2026
+·
+Remiss
+från
+Utrikesdepartementet
+Remiss av En reform av den statliga barn- och ungdomsvården, SOU 2026:52, S2026/01598
+Publicerad
+27 augusti 2026
+· Uppdaterad
+18 december 2026
+·
+Remiss
+från
+Socialdepartementet
 Remiss av Naturvårdsverkets delredovisning om genomförandet av EU:s förordning om förpackningar och förpackningsavfall, KN2026/02416
 Publicerad
 17 december 2026
@@ -134,24 +220,6 @@ Publicerad
 Remiss
 från
 Finansdepartementet
-Remiss av SOU 2026:41 Jämställdhet i en föränderlig tid – nuläge och vägar framåt, A2026/00661
-Publicerad
-03 september 2026
-· Uppdaterad
-17 december 2026
-·
-Remiss
-från
-Arbetsmarknadsdepartementet
-Remiss av Förslag till Europaparlamentets och rådets förordning om europeisk standardisering och om upphävande av Europaparlamentets och rådets förordning (EU) nr 1025/2012, UD2026/15243
-Publicerad
-06 november 2026
-· Uppdaterad
-17 december 2026
-·
-Remiss
-från
-Utrikesdepartementet
 Remiss av SOU 2026:54 Stärkt egendomsskydd i regeringsformen, Ju2026/01855
 Publicerad
 09 september 2026
@@ -161,38 +229,11 @@ Publicerad
 Remiss
 från
 Justitiedepartementet
-Remiss av Europeiska kommissionens förslag till ändring av yrkeskvalifikationsdirektivet och förslag till nytt direktiv om erkännande av kvalifikationer som innehas av tredjelandsmedborgare, UD2026/16705
-Publicerad
-05 november 2026
-· Uppdaterad
-17 december 2026
-·
-Remiss
-från
-Utrikesdepartementet
 Remiss Ds 2026:18 Slutredovisning av tilläggsuppdraget om stärkt samverkan mellan socialtjänst och barn- och ungdomspsykiatri i brottsförebyggande syfte, S2026/01742
 Publicerad
 04 september 2026
 · Uppdaterad
 17 december 2026
-·
-Remiss
-från
-Socialdepartementet
-Remiss av SOU 2026:56 En lag om företagsansvar – Genomförande av EU-direktivet om tillbörlig aktsamhet för företag i fråga om hållbarhet, KN2026/01886
-Publicerad
-06 oktober 2026
-· Uppdaterad
-16 december 2026
-·
-Remiss
-från
-Klimat- och näringslivsdepartementet
-Remiss av En reform av den statliga barn- och ungdomsvården, SOU 2026:52, S2026/01598
-Publicerad
-27 augusti 2026
-· Uppdaterad
-16 december 2026
 ·
 Remiss
 från
@@ -222,42 +263,3 @@ Publicerad
 Remiss
 från
 Försvarsdepartementet
-Remiss av departementspromemoria Ökat skydd för hundar och andra tamdjur vid rovdjursangrepp, LI2026/01961
-Publicerad
-11 december 2026
-·
-Remiss
-från
-Landsbygds- och infrastrukturdepartementet
-Remiss av förslag till EU-förordning om konsumentskyddssamarbete (CPC-förordningen) och bilaga till förslag till EU-förordning om konsumentskyddssamarbete (CPC-förordningen), Fi2026/02285
-Publicerad
-10 december 2026
-·
-Remiss
-från
-Finansdepartementet
-Remiss av betänkandet En ny speciallärarutbildning (SOU 2026:50), U2026/01497
-Publicerad
-01 september 2026
-· Uppdaterad
-10 december 2026
-·
-Remiss
-från
-Utbildningsdepartementet
-Remiss av Regeringsuppdrag att ta fram förslag på hur typgodkännande av småhus kan genomföras, LI2026/ 01158
-Publicerad
-11 augusti 2026
-· Uppdaterad
-10 december 2026
-·
-Remiss
-från
-Landsbygds- och infrastrukturdepartementet
-Remiss av promemoria Ändring av detaljplan, LI2026/01339
-Publicerad
-02 juli 2026
-· Uppdaterad
-10 december 2026
-·
-Remiss
