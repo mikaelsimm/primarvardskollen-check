@@ -35,8 +35,10 @@ Anslås: 2026-11-24
 Anslaget till och med: 2026-12-17
 Läs protokoll
 Patientnämnden
-Mötesdatum:
-Anslås:
+Mötesdatum: 2026-12-03
+Anslås: 2026-12-21
+Anslaget till och med: 2027-01-14
+Läs protokoll
 Regionrevisionen
 Mötesdatum: 2026-12-01
 Anslås: 2026-12-10

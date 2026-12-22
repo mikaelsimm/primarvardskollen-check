@@ -96,7 +96,6 @@ Agerar som Smittskydd och Strama Stockholms lokala representanter i länet. De f
 Lagen om samverkan vid utskrivning
 Samlad information om utvecklingsarbete och överenskommelse i Stockholms län med utgångspunkt i lag (2017:612) om samverkan för utskrivning från sluten hälso- och sjukvård.
 Vägledning - delegering korttidsboende LSS
-Tydliggörande av ansvarsförhållanden för vårdgivare och andra aktörer vid korttidsboende för barn och ungdomar enligt LSS, (Lagen (1993:387) om stöd och service till vissa funktionshindrade).
 Viss – viss.nu
 Psykisk hälsa – Kunskapsstöd för vårdgivare
 VIP – Nationella vård- och insatsprogram
@@ -149,7 +148,6 @@ Bilaga 8. Ansvarsförbindelse anslutning digitala tjänster och system | https:/
 Förlaga avtal – vårdcentral | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/forlaga-avtal.pdf
 Förlaga till avtal – vårdcentral | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/forlaga-till-avtal-vc.pdf
 Kravlista – fysisk tillgänglighet avseende lokaler | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/kravlista-fysisk-tillganglighet.pdf
-Vägledning - delegering korttidsboende LSS | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/vagledning-delegering-korttidsboende-lss.pdf
 Krav för att uppfylla god hygienisk standard i mottagningsverksamhet | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/vardhygieniska-aspekter-inf-driftstart-hlm-m-basal-hemsjukvard.pdf
 Ansvarsfördelning gällande familje- och föräldrastöd | https://vardgivarguiden.se/kunskapsstod/halsoframjande-arbete/levnadsvanor/familjestodsprogram/ansvarsfordelning-familj-foraldrastod/
 Lokalt Smittskydds- och Strama-ansvariga | https://vardgivarguiden.se/kunskapsstod/smittskydd/amnesomraden/lokalt-smittskydds-och-stramaansvariga/
@@ -163,5 +161,4 @@ Bilaga 8. Ansvarsförbindelse anslutning digitala tjänster och system | https:/
 Förlaga avtal – vårdcentral | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/forlaga-avtal.pdf
 Förlaga till avtal – vårdcentral | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/forlaga-till-avtal-vc.pdf
 Kravlista – fysisk tillgänglighet avseende lokaler | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/kravlista-fysisk-tillganglighet.pdf
-Vägledning - delegering korttidsboende LSS | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/vagledning-delegering-korttidsboende-lss.pdf
 Krav för att uppfylla god hygienisk standard i mottagningsverksamhet | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/vardhygieniska-aspekter-inf-driftstart-hlm-m-basal-hemsjukvard.pdf

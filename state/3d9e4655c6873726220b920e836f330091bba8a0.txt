@@ -1,7 +1,58 @@
 Läkemedelsnytt
 Läkemedelsnytt är Läkemedelskommitténs nyhetsbrev.
 2026
-Nr 3 - oktober - Tema dosförskrivning och Pascal
+Nr 4 december - Nyheter från Strama
+Utskriftsversion av nyhetsbrevet
+Nyheter från Strama
+Formelbaserade ordinationsmallar för antibiotikaförskrivning till barn
+I syfte att få en bättre dosering till varje patient går vi över till formelbaserade ordinationsmallar för flytande antibiotika till barn. Övergången inleds med mallar för fenoximetylpenicillin (PcV) och kommer att omfatta samtliga mallar för flytande antibiotikapreparat. Ordet formel finns i mallnamnen. Mallarna innehåller information om avrundning och maxdos. De gamla mallarna i viktintervall kommer under 2027 att tas bort och fullt ut ersättas av formelbaserade mallar.
+Antibiotikaförskrivning, urinvägsinfektioner och kodning inom Hälsoval Kalmar län
+Region Kalmar län är en av få regioner som i dagsläget inte uppfyller nationella Stramas övergripande mål om max 250 recept/1000 invånare och år. Bidragande till detta är att vi är en av de regioner i Sverige där det förskrivs mest antibiotika mot urinvägsinfektioner.
+År 2025 förskrevs totalt 34 636 antibiotika-ordinationer i hälsoval Kalmar län. Av dessa var 11 104 ordinationer, alltså omkring 32%, förskrivningar av cystitläkemedlen pivmecillinam och nitrofurantoin. Av dessa har 6 974 kodats som nedre UVI hos kvinnor och 1 337 som nedre UVI hos män. Bland resterande återfinns 46 som kodats som övre UVI hos kvinnor, 14 som övre UVI hos män, 1485 ej diagnoskodade, 731 med symtomdiagnoser och vidare en blandning av andra koder. Statistik och journalgranskning har gjort tydligt att det förekommer felkodning mellan övre och nedre UVI i bägge riktningar.
+Av alla antibiotikaordinationer i hälsoval som ej diagnossatts eller som fått symtomdiagnos har majoriteten förskrivits förstahandspreparat mot akut cystit, se diagram nedan. Vanligast efter dessa är betalaktamasresistenta penicilliner som främst används vid hud- och mjukdelsinfektioner. Urinvägsinfektioner och hud- och mjukdelsinfektioner handläggs ofta av sjuksköterskor och läkare i samarbete. Lokala Strama ser behov av förtydligad ansvarsfördelning för diagnoskodningen, och anser att läkare bör journalföra och diagnoskoda antibiotikabehandlade infektioner utifrån sin medicinska bedömning.
+Antibiotikaförskrivning vid ordinationer som saknar diagnossättning eller där symtomdiagnos används.
+Höjdpunkter i SILFs reviderade vårdprogram för urinvägsinfektioner
+Svenska infektionsläkarföreningen (SILF) har under våren 2026 reviderat sitt vårdprogram för urinvägsinfektioner. Bland nyheter i vårdprogrammet ses förkortad rekommenderad behandlingslängd vid febril UVI hos män från 14 till 7 dagar (i frånvaro av immunsuppression eller samtidig misstänkt akut bakteriell prostatit med prostatasmärta). Strama Nationell och förskrivningsmallar i Cosmic har uppdaterats.
+I vårdprogrammet finns uppdaterat kunskapsunderlag avseende komplementär behandling vid recidiverande UVI hos kvinnor där det ses viss evidens för preparat som metenamin (Hiprex) och tranbärsprodukter men stödet för UVI-vaccin är otillräckligt. Avsnittet om recidiverande UVI och förebyggande behandling är särskilt läsvärt för primärvården. Man går bland annat igenom lokal östrogenbehandling till postmenopausala kvinnor, förebyggande effekt av ökat vätskeintag hos kvinnor som dricker mindre än 1,5 liter per dag, antibiotikaprofylax och åtgärder kvinnan kan vidta själv. Vårdprogrammet innehåller även förtydligade råd kring kateterassocierad UVI där man vid lokala symtom rekommenderar kateterbyte och åtföljande urinodling med svar före eventuell antibiotikabehandling, och där man vid febrila kateterassocierade urinvägsinfektioner bör överväga sjukhusvård pga. ökad risk för resistenta bakterier.
+UVI-checklista akut cystit hos kvinnor från 15 år
+Med målsättningen att få en mer enhetlig handläggning överensstämmande med aktuella riktlinjer har lokala Strama Kalmar län i samarbete med flera instanser tagit fram en gemensam UVI-checklista för bedömning av akuta cystiter hos kvinnor från 15 års ålder. Den innehåller anamnestiska frågor, patientinformation, råd om handläggning och exempel på användbara diagnoskoder. UVI-checklistan och relaterade dokument finns under lokala Stramas hemsida på vårdgivarwebben.
+UVI-Checklista Akut cystit hos kvinnor från 15 år
+Vid frågor kontakta Amanda Wilsson.
+Innehållsansvarig:
+Ola Nordqvist, ordf. Strama Region Kalmar län
+Önskelista från apoteken
+Avsluta fler förskrivningar
+Avsluta förskrivningen och skicka en ny om läkemedlet sätts ut eller om doseringen ändras. Det är extra viktigt när förskrivningen innehåller intervaller. Kom ihåg att pop-up-rutan inte kommer upp automatiskt om ni använder funktionen ”Byt styrka” i Cosmic. Ta bort tidigare förskrivningar även om ni återgår till tidigare dosering. Det underlättar för att beräkna hur tidigt patienter får hämta ut nästa gång med subvention.
+Ange intervall
+Ange intervall i veckor eller dagar, inte i månader. Var noga med att förtydliga vid receptförnyelser när patienten får hämta första gången.
+Använd OBS!
+Använd OBS (SIC) på förskrivningen vid doseringar som avviker från FASS. Då slipper apoteken ringa er och stämma av doseringen.
+Kontrollera förnyad förskrivning noggrant
+Det händer att inaktuell text med gamla datum eller felaktiga subventionskoder följer med vid receptförnyelser. Ögna alltid igenom informationen i Utkorgen så att den är korrekt innan ni skickar receptet.
+Information till apoteket
+Använd gärna kommentar till apoteket för att lämna information exempelvis om att läkemedlet ska hämtas av personal, gärna även vilken avdelning eller boende personalen tillhör.
+Receptfria läkemedel
+Antihistaminer
+Apotekspersonal får inte rekommendera försäljning av desloratadin till barn < 6 år. Om vården rekommenderar att barn under 6 år ska köpa detta som egenvård, behöver apoteken få en tydlig hänvisning, exempelvis via receptförskrivning.
+Hostmediciner
+Apoteken önskar att vården vänligen inte hänvisar till receptfria alternativ mot hosta som alternativ till förskrivning.
+Notiser
+Patent apixaban (Eliquis) har utgått
+I slutet av november gick patentet på Eliquis. Generiska produkter finns redan på marknaden, där periodens vara ligger på under en krona per dygn, vilket motsvarar en 96 % minskning. Byte sker automatiskt på apoteket. Det är därmed dags att lära sig det generiska namnet apixaban från och med nu.
+Warfarin Orion restnoterat
+Warfarin Orion (vita tabletter) är restnoterat till preliminärt februari 2027. Waran finns att tillgå, men det kräver nytt recept. Inga extra provtagningar bedöms nödvänidga i samband med preparatbytet. Se sidan
+Restsituationer för mer information.
+Läkemedelsboken
+Sedan 2022 förvaltar Läkemedelsverket Läkemedelsboken. Nu börjar de flesta kapitel vara kompletta. Där finns terapispecifika kapitel skrivna av experter i landet, men även generella kapitel om läkemedel relaterat till receptförskrivning, biverkningar, rationell förskrivning, hälsoekonomiska utvärderingar etc. Ni hittar Läkemedelsboken på
+lakemedelsboken.se
+eller i menyn i Cosmic.
+Janusmed beslutsstöd
+Janusmed önskar att få in synpunkter från oss som använder deras tjänster. Har ni åsikter kring vad som ska finnas för typ av interaktioner i Janusmed Interaktioner, kan ni fylla i nedanstående enkät. Är ni intresserade att ge synpunkter på samtliga beslutsstöd i Janusmed, kan ni vara med i deras användarpanel.
+Användarenkät för Janusmed interaktioner
+Läs mer om hur du kan bidra till utvecklingen av Janusmeds kunskapsstöd
+Innehållsansvarig:
+Fredrik Hagerman, ordförande i Läkemedelskommittén
+Nr 3 oktober - Tema dosförskrivning och Pascal
 Utskriftsversion
 Vad är Pascal och vilka patienter är lämpliga?
 Pascal är ett webbaserat förskrivningsverktyg för att förskriva, ändra, förnya och avsluta recept, samt beställa läkemedel till patienter som får sina läkemedel maskinellt dosdispenserade.
