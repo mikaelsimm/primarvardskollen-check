@@ -1,3 +1,4 @@
+Driftstatus
 Här hittar du information om pågående driftstörningar, planerat underhåll samt uppdateringar. Äldre meddelanden för respektive tjänst finns under rubriken Historik.
 Aktuellt
 Alla tjänster är i full drift
@@ -23,9 +24,9 @@ Om tjänsten för hantering av recept inte fungerar
 Till dig som privatperson - Om apoteket inte kan expediera ditt recept
 Till dig som arbetar på apotek - om tjänsten för hantering av recept inte fungerar
 Till dig som arbetar inom sjukvården - om inte tjänsten för hantering av recept inte fungerar
+Releaser, servicefönster, uppgraderingar och underhåll
 E-hälsomyndigheten genomför releaser 4-6 gånger per år.
 Releaseinformation
-Tidpunkter och information om våra
 Servicefönster
 Uppgraderingar
 Information inför planerade underhåll och releaser som påverkar de externa testmiljöerna.
