@@ -1,118 +1,102 @@
 {
- "datum": "2026-12-23",
+ "datum": "2026-12-24",
  "ändringar": [
   {
-   "url": "https://regionkalmar.se/nyhetslista/",
-   "tillagt": [
-    "Sjuksköterskeutbildningen i norra länet säkrad till 2032",
-    "Nyhet 2026-12-23",
-    "Region Kalmar län och Linnéuniversitetet har tecknat ett nytt samverkansavtal som innebär att sjuksköterskeutbildningen fortsätter i Västervik och Oskarshamn till och med 2032.",
-    "Region Kalmar län",
-    "Hälsa och vård",
-    "Få förändringar gällande avgifter för vårdbesök 2027",
-    "Nyhet 2026-12-22",
-    "Inför 2027 görs några mindre justeringar av patient-, intygs- och sjukreseavgifter i Region Kalmar län. Samtidigt införs avgiftsfri vaccination mot vattkoppor för barn, ett nytt bidrag för glutenfria …",
-    "Hälsa och vård"
-   ]
-  },
-  {
-   "url": "https://regionkalmar.se/politik-och-demokrati/moten-och-handlingar/anslagstavla/",
-   "tillagt": [
-    "Mötesdatum:",
-    "Anslås:",
-    "Styrelsen för samordningsförbundet i Kalmar län",
-    "Mötesdatum: 2026-12-17",
-    "Anslås: 2026-12-21",
-    "Anslaget till och med: 2027-01-11",
-    "Läs protokollet på samordningsförbundet i Kalmar läns webbplats",
-    "Anslaget till och med: 2027-01-07"
-   ]
-  },
-  {
-   "url": "https://www.regionkronoberg.se/nyheter/",
-   "tillagt": [
-    "Forskning (8)",
-    "Regional utveckling (15)",
-    "Utveckling (25)",
-    "Ny strategi ska stärka besöksnäringen i Kronoberg",
-    "23 december 2026",
-    "Regional utveckling",
-    "Naturupplevelser, lokal mat, kultur och design är områden som ska stärka Kronoberg som besöksmål. En ny besöksnäringsstrategi ger länet en gemensam riktning för arbetet med att utveckla en attraktiv o...",
-    "Etikronder rustar ambulanspersonal inför svåra beslut",
-    "22 december 2026",
-    "Utveckling",
-    "Forskning",
-    "Ambulanspersonal ställs ofta inför etiskt svåra beslut med begränsad kunskap om patientens situation. En ny avhandling i vårdvetenskap visar att strukturerade etikronder stärker ambulanspersonalens up..."
-   ]
+   "url": "https://www.regionkronoberg.se/anslagstavlan/",
+   "tillagt": []
   },
   {
    "url": "https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/",
-   "tillagt": []
+   "tillagt": [
+    "I dokumentet anges gällande krav på lokalens fysiska tillgänglighet. Redovisning av lokalens fysiska tillgänglighet ska bifogas ansökan om godkännande enligt LOV.",
+    "Kravlistan ska bifogas ansökan om vårdval Vårdcentral. Du kan spara och fylla i dokumentet direkt på datorn.",
+    "Blanketten ska endast fyllas i och skickas in om underleverantör kommer att nyttjas för utförande av uppdraget.",
+    "Inför driftstart behöver hälso- och sjukvårdsförvaltningen kontrollera att du som vårdgivare är redo att starta vårdverksamhet. Nya vårdgivare behöver implementeras i eller anslutas till ett antal it-system för att kunna bedriva era uppdrag.",
+    "Här finns blankett för uppsägning samt information om hur avtal kan avslutas och ditt ansvar som vårdgivare om verksamheten upphör. Gäller alla former av vårdavtal.",
+    "Vid ohälsosamma matvanor, otillräcklig fysisk aktivitet, övervikt eller obesitas.",
+    "Agerar som Smittskydd och Strama Stockholms lokala representanter i länet. De förmedlar information, kunskap och samordnar smittskydds- och stramaarbetet i primärvården.",
+    "Samlad information om utvecklingsarbete och överenskommelse i Stockholms län med utgångspunkt i lag (2017:612) om samverkan för utskrivning från sluten hälso- och sjukvård.",
+    "Tydliggörande av ansvarsförhållanden för vårdgivare och andra aktörer vid korttidsboende för barn och ungdomar enligt LSS, (Lagen (1993:387) om stöd och service till vissa funktionshindrade).",
+    "Gäller planerade och oplanerade medicinska bedömningar, utredningar och behandlingar för äldre. Ansökningshandlingar, godkända vårdgivare, rapporteringsanvisning och kontaktuppgifter.",
+    "Skyddade personuppgifter | https://vardgivarguiden.se/administration/patientadministration/patientnara-rutiner/skyddade-personuppgifter/",
+    "Avsluta avtal inom vårdval | https://vardgivarguiden.se/administration/verksamhetsadministration/administrera-ditt-avtal/avsluta-avtal/",
+    "Vårdval Läkarinsatser i särskilda boenden för äldre | https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/lakarinsatser-i-sarskilda-boenden-for-aldre/",
+    "Driftstart av vårdval | https://vardgivarguiden.se/avtal/driftstart-verksamhet/",
+    "Lagen om samverkan vid utskrivning | https://vardgivarguiden.se/avtal/samverkansomraden/samverkan-vid-utskrivning/",
+    "Bilaga 8. Ansvarsförbindelse anslutning digitala tjänster och system | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansvarsforbindelse-anslutning-digitala-tjanster-och-system.pdf",
+    "Kravlista – fysisk tillgänglighet avseende lokaler | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/kravlista-fysisk-tillganglighet.pdf",
+    "Vägledning - delegering korttidsboende LSS | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/vagledning-delegering-korttidsboende-lss.pdf",
+    "Krav för att uppfylla god hygienisk standard i mottagningsverksamhet | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/vardhygieniska-aspekter-inf-driftstart-hlm-m-basal-hemsjukvard.pdf",
+    "Ansvarsfördelning gällande familje- och föräldrastöd | https://vardgivarguiden.se/kunskapsstod/halsoframjande-arbete/levnadsvanor/familjestodsprogram/ansvarsfordelning-familj-foraldrastod/",
+    "Lokalt Smittskydds- och Strama-ansvariga | https://vardgivarguiden.se/kunskapsstod/smittskydd/amnesomraden/lokalt-smittskydds-och-stramaansvariga/",
+    "Bilaga 8. Ansvarsförbindelse anslutning digitala tjänster och system | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansvarsforbindelse-anslutning-digitala-tjanster-och-system.pdf",
+    "Kravlista – fysisk tillgänglighet avseende lokaler | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/kravlista-fysisk-tillganglighet.pdf",
+    "Vägledning - delegering korttidsboende LSS | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/vagledning-delegering-korttidsboende-lss.pdf",
+    "Krav för att uppfylla god hygienisk standard i mottagningsverksamhet | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/vardhygieniska-aspekter-inf-driftstart-hlm-m-basal-hemsjukvard.pdf"
+   ]
   },
   {
    "url": "https://www.regeringen.se/remisser/",
    "tillagt": [
-    "3378",
-    "3378",
-    "Remiss av Europeiska kommissionens förslag vad gäller mervärdesskatteregler för resor, COM (2026) 673 final och COM (2026) 674 final, Fi2026/02396",
+    "3382",
+    "3382",
+    "Remiss av Europeiska kommissionens förslag till förordning om stärkt energisäkerhet i el- och gassektorn, ändring av förordning (EU) 2019/942 och (EU) 2024/1789, och upphävande av förordning (EU) 2017/1938 och (EU) 2019/941 samt Europeiska kommissionens förslag till förordning om försörjningstrygghet för flytande bränsle, och upphävande av rådets direktiv (EU) 2009/119/EC, KN2026/02512",
     "Publicerad",
-    "22 december 2026",
+    "23 december 2026",
     "·",
     "Remiss",
     "från",
-    "Finansdepartementet",
-    "Remiss av Ds 2026:16 Anpassningar av svensk rätt till EU:s maskinförordning, A2026/00862",
+    "Klimat- och näringslivsdepartementet",
+    "Remiss av EU-kommissionens förslag till rättsakt om cirkulär ekonomi (Circular Economy Act, CEA), KN2026/02511",
     "Publicerad",
-    "15 september 2026",
-    "· Uppdaterad",
-    "22 december 2026",
+    "23 december 2026",
     "·",
     "Remiss",
     "från",
-    "Arbetsmarknadsdepartementet",
-    "Remiss av Kommissionens förslag till Europaparlamentets och rådets förordning om stärkande av det europeiska forskningsområdet och om ändring av direktiv (EU) 2019/1024 (ERA akten), U2026/02081",
+    "Klimat- och näringslivsdepartementet",
+    "Remiss Ds 2026:23 Uppdrag om att utreda bättre förutsättningar för att följa upp barns och ungas hälsa och hälsoutvecklingrns och ungas hälsa, S2026/02261",
     "Publicerad",
-    "22 december 2026",
+    "23 december 2026",
     "·",
     "Remiss",
     "från",
-    "Utbildningsdepartementet",
+    "Socialdepartementet",
     "Remiss av SOU 2026:54 Stärkt egendomsskydd i regeringsformen, Ju2026/01855",
     "Publicerad",
     "09 september 2026",
     "· Uppdaterad",
-    "22 december 2026",
+    "23 december 2026",
     "·",
     "Remiss",
     "från",
     "Justitiedepartementet",
+    "Remiss av promemoria En anpassning av bestämmelserna om kontroll av ekologisk produktion till EU:s nya förordning om ekologisk produktion och märkning av ekologiska produkter, N2019/03272/RS",
+    "Publicerad",
+    "23 december 2026",
+    "·",
+    "Remiss",
     "Remiss av En reform av den statliga barn- och ungdomsvården, SOU 2026:52, S2026/01598",
     "Publicerad",
-    "27 augusti 2026",
-    "· Uppdaterad",
-    "22 december 2026",
-    "·"
-   ]
-  },
-  {
-   "url": "https://www.ehalsomyndigheten.se/verksamhet/driftinformation/",
-   "tillagt": [
-    "Driftstatus",
-    "Releaser, servicefönster, uppgraderingar och underhåll"
+    "27 augusti 2026"
    ]
   },
   {
    "url": "https://samverkan.regionsormland.se/for-vardgivare/vardval-primarvard-halsoval/regelbok-for-vardval-vardcentral/",
    "tillagt": [
-    "1U22",
-    "SURH"
+    "Regelbok för vårdval vårdcentral i Region Sörmland 2027",
+    "Regelbok för vårdval vårdcentral i Region Sörmland 2027 (pdf)",
+    "Kravspecifikation för barnhälsovård i Region Sörmland 2027 (pdf)",
+    "Prislista till regelbok för vårdval vårdcentral i Region Sörmland 2027 (pdf)",
+    "Regelbok för vårdval vårdcentral i Region Sörmland 2026, giltig från och med 2026-09-01 (pdf)",
+    "P5FM",
+    "Q6GJ"
    ]
   },
   {
    "url": "https://regionsormland.se/halsa-vard/region-sormlands-ansvar-for-digitala-vardgivare/",
    "tillagt": [
-    "YBMW",
-    "43KP"
+    "C7DA",
+    "J271"
    ]
   }
  ],
@@ -133,20 +117,20 @@
   "OFÖRÄNDRAD | https://regionblekinge.se/om-webbplatsen/nyheter/nyheter-och-pressmeddelande.html",
   "OFÖRÄNDRAD | https://vardgivare.regionkalmar.se/samverkan--avtal/halsoval/",
   "OFÖRÄNDRAD | https://vardgivare.regionkalmar.se/nyheter/",
-  "ÄNDRAD | https://regionkalmar.se/nyhetslista/",
+  "OFÖRÄNDRAD | https://regionkalmar.se/nyhetslista/",
   "OFÖRÄNDRAD | https://vardgivare.regionkalmar.se/samverkan--avtal/halsoval/bilagor/",
   "OFÖRÄNDRAD | https://vardgivare.regionkalmar.se/samverkan--avtal/halsoval/ersattning-for-varden/",
   "OFÖRÄNDRAD | https://regionkalmar.se/politik-och-demokrati/moten-och-handlingar/",
-  "ÄNDRAD | https://regionkalmar.se/politik-och-demokrati/moten-och-handlingar/anslagstavla/",
+  "OFÖRÄNDRAD | https://regionkalmar.se/politik-och-demokrati/moten-och-handlingar/anslagstavla/",
   "OFÖRÄNDRAD | https://vardgivare.regionkalmar.se/vard--behandling/lakemedel/lakemedelsnytt---nyhetsbrev/",
   "OFÖRÄNDRAD | https://vardgivare.regionkalmar.se/it--service/it-nyhetsbrev/",
   "OFÖRÄNDRAD | https://vardgivare.regionkalmar.se/samverkan--avtal/lansgemensamledning/sammanhallen-vard-och-omsorg/",
   "OFÖRÄNDRAD | https://www.regionkronoberg.se/vardgivare/vardadministration/vardval/vardval-primarvard/",
-  "ÄNDRAD | https://www.regionkronoberg.se/nyheter/",
+  "OFÖRÄNDRAD | https://www.regionkronoberg.se/nyheter/",
   "OFÖRÄNDRAD | https://www.regionkronoberg.se/vardgivare/vardriktlinjer/smittskydd/",
   "OFÖRÄNDRAD | https://www.regionkronoberg.se/politik-och-demokrati/politisk-organisation/namnden-for-folkhalsa-och-vardval/",
   "OFÖRÄNDRAD | https://www.regionkronoberg.se/politik-och-demokrati/politisk-organisation/regionfullmaktige/",
-  "OFÖRÄNDRAD | https://www.regionkronoberg.se/anslagstavlan/",
+  "ÄNDRAD | https://www.regionkronoberg.se/anslagstavlan/",
   "OFÖRÄNDRAD | https://www.regionkronoberg.se/vardgivare/vardriktlinjer/lakemedel/lakemedelsnyheter/",
   "OFÖRÄNDRAD | https://www.regionkronoberg.se/vardgivare/vardadministration/journalhantering/cosmic-versionsuppgraderingar/",
   "OFÖRÄNDRAD | https://www.regionkronoberg.se/contentassets/f225d486a4f74abb97d7a9a492cbc879/overenskommelse-in--och-utskrivning-av-patienter-i-slutenvard-i-kronobergs-lan-202409062.pdf",
@@ -180,7 +164,7 @@
   "OFÖRÄNDRAD | https://skr.se/halsaochsjukvard/ekonomiochavgiftersjukvard/riksavtalforutomlansvard.7875.html",
   "ÄNDRAD | https://www.regeringen.se/remisser/",
   "OFÖRÄNDRAD | https://www.riksdagen.se/sv/dokument-och-lagar/",
-  "ÄNDRAD | https://www.ehalsomyndigheten.se/verksamhet/driftinformation/",
+  "OFÖRÄNDRAD | https://www.ehalsomyndigheten.se/verksamhet/driftinformation/",
   "OFÖRÄNDRAD | https://www.inera.se/driftstatus",
   "ÄNDRAD | https://samverkan.regionsormland.se/for-vardgivare/vardval-primarvard-halsoval/regelbok-for-vardval-vardcentral/",
   "ÄNDRAD | https://regionsormland.se/halsa-vard/region-sormlands-ansvar-for-digitala-vardgivare/",

@@ -119,10 +119,3 @@ Datum för uppsättande:
 Datum för nedtagande:
 2026-12-25
 Protokoll regionfullmäktige 2026-11-25
-Anslag/bevis
-Hälso- och sjukvårdsnämnden
-Datum för uppsättande:
-2026-12-01
-Datum för nedtagande:
-2026-12-23
-Protokoll hälso- och sjukvårdnsämnden 2026-11-24
