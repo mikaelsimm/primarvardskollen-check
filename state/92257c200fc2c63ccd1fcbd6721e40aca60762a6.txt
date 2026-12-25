@@ -85,7 +85,7 @@ Mottagarens e-post
 (Obligatoriskt fält)
 Meddelande:
 Ange kontrollord
-P5FM
+7CED
 Ärende:
 (Obligatoriskt fält)
 Meddelande:
@@ -102,7 +102,7 @@ Du har rätt att få uppgifterna raderade. Lämna meddelande till webbsupport@re
 Om personuppgifter i Region Sörmland
 Jag samtycker till att Region Sörmland sparar personuppgifterna som jag skriver in i detta formulär.
 Ange kontrollord
-Q6GJ
+557R
 Om webbplatsen
 Om Samverkanswebben
 Tillgänglighetsredogörelse
