@@ -1,55 +1,92 @@
 {
- "datum": "2026-12-25",
+ "datum": "2026-12-28",
  "ändringar": [
+  {
+   "url": "https://regionkalmar.se/nyhetslista/",
+   "tillagt": [
+    "Nya satsningar ska få fler i Kalmar län i rörelse",
+    "Nyhet 2026-12-28",
+    "Nu står det klart vilka föreningar och organisationer i Kalmar län som får dela på Region Kalmar läns projektbidrag för att främja rörelse och hälsa. Stödet ska fler få möjlighet att vara fysiskt akti…",
+    "Region Kalmar län",
+    "Regional utveckling",
+    "Hälsa och vård"
+   ]
+  },
   {
    "url": "https://www.regionkronoberg.se/anslagstavlan/",
    "tillagt": []
   },
   {
-   "url": "https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/",
-   "tillagt": []
+   "url": "https://www.regeringen.se/remisser/",
+   "tillagt": [
+    "Remiss av Naturvårdsverkets delredovisning Förslag till lagändringar med syfte att inrätta ett system för utökat producentansvar för textil enligt EU:s avfallsdirektiv, KN2026/01849",
+    "Publicerad",
+    "25 september 2026",
+    "· Uppdaterad",
+    "23 december 2026",
+    "·",
+    "Remiss",
+    "från",
+    "Klimat- och näringslivsdepartementet"
+   ]
   },
   {
    "url": "https://www.riksdagen.se/sv/dokument-och-lagar/",
    "tillagt": [
-    "ï»¿",
-    "StÃ¶rningar - Riksdagen",
-    "Just nu kan det vara svÃ¥rt att nÃ¥ tjÃ¤nsterna pÃ¥ riksdagens webbplats,",
-    "riksdagen.se",
-    ". Vi arbetar fÃ¶r att lÃ¶sa problemet.",
-    "Vid frÃ¥gor om riksdagen, kontakta riksdagsinformation, e-post:",
-    ".",
-    "Sociala medier",
-    "FÃ¶lj Sveriges riksdag pÃ¥",
-    "Bluesky",
-    "och",
-    "X",
-    "fÃ¶r att fÃ¥ uppdateringar om riksdagens arbete.",
-    "Limited access to the Riksdag website",
-    "You may currently be experiencing difficulties accessing the services on the Riksdag website. We are working to resolve the problem.",
-    "If you have any questions about the Riksdag, you are welcome to contact the Riksdag Information Service, e-mail:",
-    "riksdagsinformation@riksdagen.se",
-    ".",
-    "Social media",
-    "Follow Sveriges riksdag on",
-    "Bluesky",
-    "and",
-    "X",
-    "to receive updates on the work of the Riksdag."
+    "Dokument och lagar",
+    "Det finns över en halv miljon dokument relaterade till riksdagens arbete publicerade på riksdagens webbplats. Här kan du läsa om de olika dokumenttyperna, och hitta förklaringar till vad en speciell dokumenttyp är, så som en motion eller en interpellation. Vill du söka bland dokumenten så gör du det via sökfunktionen.",
+    "Illustration: Riksdagsförvaltningen",
+    "Sök dokument & lagar",
+    "Hitta riksdagens dokument och lagar via sökfunktionen.",
+    "Lagar",
+    "Hitta svenska grundlagar, lagar och föreskrifter.",
+    "Gällande lagar och förordningar",
+    "Sveriges grundlagar och riksdagsordningen",
+    "Beslut",
+    "Hitta ärenden och beslut.",
+    "Planerade ärenden för kammaren",
+    "Beslut i korthet",
+    "Förslag",
+    "Hitta motioner och propositioner.",
+    "Motioner",
+    "Propositioner",
+    "Riksdagens olika dokumenttyper",
+    "Här hittar du riksdagens alla olika dokument indelade i kategorier. Kategorierna är ordnade efter riksdagens beslutsprocess, från förslag till lag. Under varje kategori hittar du olika dokumenttyper ordnade i bokstavsordning.",
+    "Utredningar och rapporter",
+    "De utredningar som regeringen tillsätter finns i två serier: Departementsserien (Ds) och Statens offentliga utredningar (SOU). I kommittédirektiven beskrivs uppdraget för utredningen och i kommittéberättelsen de som arbetar med det. Riksrevisionen lämnar sina granskningsrapporter till riksdagen. Rapporter från riksdagen är ett resultat av utskottens arbete med att följa upp och utvärdera riksdagens beslut.",
+    "Utredningar och rapporter",
+    "Departementsserien",
+    "Departementsserien, Ds, är en serie av förslag som olika utredningar har lämnat till regeringen. I Departementsserien kan utredningarnas slutsatser och förslag publiceras.",
+    "Departementsserien finns från mitten av 1990-talet på webbplatsen. Det finns även enstaka äldre dokument.",
+    "Departementsserien",
+    "Fakta-pm om EU-förslag",
+    "En faktapromemoria, fakta-pm, är en redogörelse från regeringen till riksdagen om ett förslag från EU-kommissionen. Där framgår vad förslaget går ut på, hur det kan påverka svenska regler och vad regeringen anser om förslaget. Fakta-pm om EU-förslag finns från 2003 på webbplatsen.",
+    "Fakta-pm om EU-förslag",
+    "Kommittéberättelser",
+    "Kommittéberättelser innehåller information om de utredningar som regeringen har tillsatt, bland annat om vilka personer som arbetar i utredningarna. Kommittéberättelser finns från början av 1990-talet på webbplatsen. Det finns även enstaka äldre dokument.",
+    "Kommittéberättelser",
+    "Kommittédirektiv",
+    "Regeringen tillsätter en statlig utredning, eller kommitté, för att utreda en fråga. I kommittédirektivet beskrivs uppdraget och när det ska vara färdigt. Kommittédirektiv finns från slutet av 1970-talet på webbplatsen. Det finns även enstaka äldre dokument.",
+    "Kommittédirektiv",
+    "Rapporter från riksdagen",
+    "Utskotten följer upp och utvärderar de beslut som riksdagen har fattat. Resultaten dokumenteras i en rapport i serien Rapporter från riksdagen (RFR) som brukar behandlas på en offentlig utfrågning. Rapporter från riksdagen finns från mitten av 1990-talet på webbplatsen.",
+    "Rapporter från riksdagen",
+    "Redogörelser",
+    "Riksdagens organ lämnar redogörelser för årets verksamhet till riksdagen. Exempel på riksdagsorgan är Riksrevisionen, Riksdagens ombudsmän (JO), riksdagsstyrelsen och Riksbanken. Det finns redogörelser från 1867 på webbplatsen."
    ]
   },
   {
    "url": "https://samverkan.regionsormland.se/for-vardgivare/vardval-primarvard-halsoval/regelbok-for-vardval-vardcentral/",
    "tillagt": [
-    "7CED",
-    "557R"
+    "2Q62",
+    "E38G"
    ]
   },
   {
    "url": "https://regionsormland.se/halsa-vard/region-sormlands-ansvar-for-digitala-vardgivare/",
    "tillagt": [
-    "VPTF",
-    "XSKQ"
+    "PXJP",
+    "D51W"
    ]
   }
  ],
@@ -70,7 +107,7 @@
   "OFÖRÄNDRAD | https://regionblekinge.se/om-webbplatsen/nyheter/nyheter-och-pressmeddelande.html",
   "OFÖRÄNDRAD | https://vardgivare.regionkalmar.se/samverkan--avtal/halsoval/",
   "OFÖRÄNDRAD | https://vardgivare.regionkalmar.se/nyheter/",
-  "OFÖRÄNDRAD | https://regionkalmar.se/nyhetslista/",
+  "ÄNDRAD | https://regionkalmar.se/nyhetslista/",
   "OFÖRÄNDRAD | https://vardgivare.regionkalmar.se/samverkan--avtal/halsoval/bilagor/",
   "OFÖRÄNDRAD | https://vardgivare.regionkalmar.se/samverkan--avtal/halsoval/ersattning-for-varden/",
   "OFÖRÄNDRAD | https://regionkalmar.se/politik-och-demokrati/moten-och-handlingar/",
@@ -103,7 +140,7 @@
   "OFÖRÄNDRAD | https://vardgivarwebben.norrbotten.se/sv/administration/vardadministrativa-rutiner/",
   "OFÖRÄNDRAD | https://vardgivarwebben.norrbotten.se/sv/kompetens-utveckling-forskning/allmanlakarkonsulterna--alk/",
   "OFÖRÄNDRAD | https://vardgivarwebben.norrbotten.se/sv/samverkan-och-avtal/kommunsamverkan/",
-  "ÄNDRAD | https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/",
+  "OFÖRÄNDRAD | https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/",
   "DELVIS KONTROLLERAD | https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ | Sidtext och länkar lästa; PDF-innehåll kunde inte verifieras",
   "OFÖRÄNDRAD | https://www.regionstockholm.se/demokrati-politik/protokoll-och-handlingar/hitta-politiska-sammantradeshandlingar/namnder/primarvardsnamnden---moteshandlingar/",
   "OFÖRÄNDRAD | https://vardgivarguiden.se/nyheter/",
@@ -115,7 +152,7 @@
   "OFÖRÄNDRAD | https://viss.nu/aktuellt",
   "OFÖRÄNDRAD | https://vardgivarguiden.se/avtal/samverkansomraden/samverkan-vid-utskrivning/om-lagen/",
   "OFÖRÄNDRAD | https://skr.se/halsaochsjukvard/ekonomiochavgiftersjukvard/riksavtalforutomlansvard.7875.html",
-  "OFÖRÄNDRAD | https://www.regeringen.se/remisser/",
+  "ÄNDRAD | https://www.regeringen.se/remisser/",
   "ÄNDRAD | https://www.riksdagen.se/sv/dokument-och-lagar/",
   "OFÖRÄNDRAD | https://www.ehalsomyndigheten.se/verksamhet/driftinformation/",
   "OFÖRÄNDRAD | https://www.inera.se/driftstatus",
