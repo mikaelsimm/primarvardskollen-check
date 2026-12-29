@@ -3,9 +3,9 @@ Driftinformation översikt
 Driftinformation
 Som berör vårdgivare och Region Norrbottens samarbetspartners som är utanför regionens nätverk. Driftinformation finns även på regionens intranät.
 Alla
-1
+2
 Pågående
-1
+2
 Planerade
 0
 Åtgärdade
@@ -22,6 +22,41 @@ Uppdateringar
 Start/Påbörjad
 Beräknad klar
 Det filter du har valt matchar inga driftmeddelanden
+chemistry-1
+Restnotering provtagningsset för odling nasopharynx, blå
+Antal uppdateringar:
+Antal uppdateringar:
+0
+Påbörjad:
+Påbörjad:
+2026-12-28, 10:03
+Beräknad klar:
+Beräknad klar:
+Okänt
+Ärende: Restnotering provtagningsset för odling nasopharynx, blå
+Område:
+Laboratoriemedicin
+Skapad:
+2026-12-28, 10:03
+Uppdaterad:
+2026-12-28, 10:03
+Direktlänk:
+Gå till driftstörning
+Beskrivning av ärende:
+Provtagningsset med artikelnummer
+16206
+(provtagningsset för odling nasopharynx, blå) är för närvarande restnoterat hos Länsservice.
+Man kan istället använda
+40066
+(provtagningspinne för nasophanrynx, flockad pinne) och sedan stoppa ner det i transportröret till
+16207
+(provtagningsset för odling urethra, orange) eller
+16205
+(provtagningsset för allämnodling, svart).
+Det som skiljer dessa provtagningsset är storleken på pinnen, transportmediet ("det svarta") i rören är samma.
+Eller så använder man
+16207
+(provtagningsset för odling urethra, orange), men den pinnen är inte lika böjlig!
 chemistry-1
 Driftstörning PNA-uppkoppling
 Antal uppdateringar:
