@@ -90,25 +90,43 @@ Använd filter
 Filtrera
 Prenumerera
 Totalt
-3382
+3383
 träffar.
 Ditt urval ger
 träffar av totalt
-3382
+3383
 Ta bort alla urval
 Ångra ta bort alla urval
-Remiss av SOU 2026:56 En lag om företagsansvar – Genomförande av EU-direktivet om tillbörlig aktsamhet för företag i fråga om hållbarhet, KN2026/01886
+Remiss av Utkast till lagrådsremiss Förlängd giltighetstid för undersökningstillstånd, N2020/01529/RS
 Publicerad
-06 oktober 2026
+01 juni 2020
 · Uppdaterad
-29 december 2026
+30 december 2026
 ·
 Remiss
 från
 Klimat- och näringslivsdepartementet
+Remiss av SOU 2026:54 Stärkt egendomsskydd i regeringsformen, Ju2026/01855
+Publicerad
+09 september 2026
+· Uppdaterad
+30 december 2026
+·
+Remiss
+från
+Justitiedepartementet
 Remiss av Naturvårdsverkets delredovisning Förslag till lagändringar med syfte att inrätta ett system för utökat producentansvar för textil enligt EU:s avfallsdirektiv, KN2026/01849
 Publicerad
 25 september 2026
+· Uppdaterad
+30 december 2026
+·
+Remiss
+från
+Klimat- och näringslivsdepartementet
+Remiss av SOU 2026:56 En lag om företagsansvar – Genomförande av EU-direktivet om tillbörlig aktsamhet för företag i fråga om hållbarhet, KN2026/01886
+Publicerad
+06 oktober 2026
 · Uppdaterad
 29 december 2026
 ·
@@ -136,15 +154,6 @@ Publicerad
 Remiss
 från
 Socialdepartementet
-Remiss av SOU 2026:54 Stärkt egendomsskydd i regeringsformen, Ju2026/01855
-Publicerad
-09 september 2026
-· Uppdaterad
-23 december 2026
-·
-Remiss
-från
-Justitiedepartementet
 Remiss av promemoria En anpassning av bestämmelserna om kontroll av ekologisk produktion till EU:s nya förordning om ekologisk produktion och märkning av ekologiska produkter, N2019/03272/RS
 Publicerad
 23 december 2026
@@ -246,12 +255,3 @@ Publicerad
 Remiss
 från
 Arbetsmarknadsdepartementet
-Remiss av Förslag till Europaparlamentets och rådets förordning om europeisk standardisering och om upphävande av Europaparlamentets och rådets förordning (EU) nr 1025/2012, UD2026/15243
-Publicerad
-06 november 2026
-· Uppdaterad
-18 december 2026
-·
-Remiss
-från
-Utrikesdepartementet
