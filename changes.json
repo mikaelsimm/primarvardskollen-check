@@ -1,115 +1,26 @@
 {
- "datum": "2026-12-31",
+ "datum": "2027-01-01",
  "ändringar": [
-  {
-   "url": "https://vardgivare.regionkalmar.se/nyheter/",
-   "tillagt": [
-    "Fel i Cosmics läkemedelsmodul",
-    "Driftstörning",
-    "Genomförs:",
-    "30 december 2026 13:40",
-    "Kategori: \t Driftinformation"
-   ]
-  },
-  {
-   "url": "https://regionkalmar.se/nyhetslista/",
-   "tillagt": [
-    "Lex Maria-anmälan efter fördröjd diagnos",
-    "Lex Maria 2026-12-30",
-    "Chefläkare Gunhild Nordesjö Haglund vid Länssjukhuset i Kalmar har gjort en anmälan enligt lex Maria efter att ett barn fått en fördröjd diagnos.",
-    "Lex Maria"
-   ]
-  },
   {
    "url": "https://www.regionkronoberg.se/anslagstavlan/",
    "tillagt": []
   },
   {
    "url": "https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/",
-   "tillagt": [
-    "Hälso- och sjukvårdsförvaltningen i Region Stockholm följer upp hälso- och sjukvården på systemnivå, avtalsområden samt enskilda leverantörer.",
-    "Vårdgivare kan ansöka om att starta vårdverksamhet inom ett antal vårdval. Här finns information om ansökningsprocessen.",
-    "Ifyllningsbar blankett för ansökan om godkännande enligt lag om valfrihetssystem, LOV. Gäller från 1 mars 2026.",
-    "Blankett för ansökan om godkännande enligt lag om valfrihetssystem, LOV. Gäller från 1 mars 2025.",
-    "I dokumentet anges gällande krav på lokalens fysiska tillgänglighet. Redovisning av lokalens fysiska tillgänglighet ska bifogas ansökan om godkännande enligt LOV.",
-    "Kravlistan ska bifogas ansökan om vårdval Vårdcentral. Du kan spara och fylla i dokumentet direkt på datorn.",
-    "Blanketten ska endast fyllas i och skickas in om underleverantör kommer att nyttjas för utförande av uppdraget.",
-    "Inför driftstart behöver hälso- och sjukvårdsförvaltningen kontrollera att du som vårdgivare är redo att starta vårdverksamhet. Nya vårdgivare behöver implementeras i eller anslutas till ett antal it-system för att kunna bedriva era uppdrag.",
-    "Här finns blankett för uppsägning samt information om hur avtal kan avslutas och ditt ansvar som vårdgivare om verksamheten upphör. Gäller alla former av vårdavtal.",
-    "Vid ohälsosamma matvanor, otillräcklig fysisk aktivitet, övervikt eller obesitas.",
-    "Agerar som Smittskydd och Strama Stockholms lokala representanter i länet. De förmedlar information, kunskap och samordnar smittskydds- och stramaarbetet i primärvården.",
-    "Samlad information om utvecklingsarbete och överenskommelse i Stockholms län med utgångspunkt i lag (2017:612) om samverkan för utskrivning från sluten hälso- och sjukvård.",
-    "Tydliggörande av ansvarsförhållanden för vårdgivare och andra aktörer vid korttidsboende för barn och ungdomar enligt LSS, (Lagen (1993:387) om stöd och service till vissa funktionshindrade).",
-    "Gäller planerade och oplanerade medicinska bedömningar, utredningar och behandlingar för äldre. Ansökningshandlingar, godkända vårdgivare, rapporteringsanvisning och kontaktuppgifter.",
-    "Skyddade personuppgifter | https://vardgivarguiden.se/administration/patientadministration/patientnara-rutiner/skyddade-personuppgifter/",
-    "Avsluta avtal inom vårdval | https://vardgivarguiden.se/administration/verksamhetsadministration/administrera-ditt-avtal/avsluta-avtal/",
-    "Om uppföljning av vårdavtal | https://vardgivarguiden.se/administration/verksamhetsadministration/uppfoljning/uppfoljning-av-vardavtal/",
-    "Vårdval Läkarinsatser i särskilda boenden för äldre | https://vardgivarguiden.se/avtal/avtalsomrade/lov-vardval-stockholm/lakarinsatser-i-sarskilda-boenden-for-aldre/",
-    "Driftstart av vårdval | https://vardgivarguiden.se/avtal/driftstart-verksamhet/",
-    "Så ansöker du | https://vardgivarguiden.se/avtal/lov/avtal-vardval-lov/",
-    "Lagen om samverkan vid utskrivning | https://vardgivarguiden.se/avtal/samverkansomraden/samverkan-vid-utskrivning/",
-    "Ansökan om godkännande | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansokningsblankett-vardval-vardcentral.pdf",
-    "Ansökan om godkännande | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansokningsblankett.pdf",
-    "Bilaga 8. Ansvarsförbindelse anslutning digitala tjänster och system | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansvarsforbindelse-anslutning-digitala-tjanster-och-system.pdf",
-    "Kravlista – fysisk tillgänglighet avseende lokaler | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/kravlista-fysisk-tillganglighet.pdf",
-    "Vägledning - delegering korttidsboende LSS | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/vagledning-delegering-korttidsboende-lss.pdf",
-    "Krav för att uppfylla god hygienisk standard i mottagningsverksamhet | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/vardhygieniska-aspekter-inf-driftstart-hlm-m-basal-hemsjukvard.pdf",
-    "Ansvarsfördelning gällande familje- och föräldrastöd | https://vardgivarguiden.se/kunskapsstod/halsoframjande-arbete/levnadsvanor/familjestodsprogram/ansvarsfordelning-familj-foraldrastod/",
-    "Lokalt Smittskydds- och Strama-ansvariga | https://vardgivarguiden.se/kunskapsstod/smittskydd/amnesomraden/lokalt-smittskydds-och-stramaansvariga/",
-    "Ansökan om godkännande | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansokningsblankett-vardval-vardcentral.pdf",
-    "Ansökan om godkännande | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansokningsblankett.pdf",
-    "Bilaga 8. Ansvarsförbindelse anslutning digitala tjänster och system | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/ansvarsforbindelse-anslutning-digitala-tjanster-och-system.pdf",
-    "Kravlista – fysisk tillgänglighet avseende lokaler | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/kravlista-fysisk-tillganglighet.pdf",
-    "Vägledning - delegering korttidsboende LSS | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/vagledning-delegering-korttidsboende-lss.pdf",
-    "Krav för att uppfylla god hygienisk standard i mottagningsverksamhet | https://vardgivarguiden.se/globalassets/avtal/avtalsomrade/lov-vardval-stockholm/vardcentral/vardhygieniska-aspekter-inf-driftstart-hlm-m-basal-hemsjukvard.pdf"
-   ]
-  },
-  {
-   "url": "https://www.regeringen.se/remisser/",
-   "tillagt": [
-    "3383",
-    "3383",
-    "Remiss av Utkast till lagrådsremiss Förlängd giltighetstid för undersökningstillstånd, N2020/01529/RS",
-    "Publicerad",
-    "01 juni 2020",
-    "· Uppdaterad",
-    "30 december 2026",
-    "·",
-    "Remiss",
-    "från",
-    "Klimat- och näringslivsdepartementet",
-    "Remiss av SOU 2026:54 Stärkt egendomsskydd i regeringsformen, Ju2026/01855",
-    "Publicerad",
-    "09 september 2026",
-    "· Uppdaterad",
-    "30 december 2026",
-    "·",
-    "Remiss",
-    "från",
-    "Justitiedepartementet",
-    "Remiss av Naturvårdsverkets delredovisning Förslag till lagändringar med syfte att inrätta ett system för utökat producentansvar för textil enligt EU:s avfallsdirektiv, KN2026/01849",
-    "Publicerad",
-    "25 september 2026",
-    "· Uppdaterad",
-    "30 december 2026",
-    "·",
-    "Remiss",
-    "från",
-    "Klimat- och näringslivsdepartementet"
-   ]
+   "tillagt": []
   },
   {
    "url": "https://samverkan.regionsormland.se/for-vardgivare/vardval-primarvard-halsoval/regelbok-for-vardval-vardcentral/",
    "tillagt": [
-    "F4SG",
-    "8WHH"
+    "N6XF",
+    "MKCW"
    ]
   },
   {
    "url": "https://regionsormland.se/halsa-vard/region-sormlands-ansvar-for-digitala-vardgivare/",
    "tillagt": [
-    "A2Q5",
-    "1DPG"
+    "MFBG",
+    "GSE3"
    ]
   }
  ],
@@ -129,8 +40,8 @@
   "OFÖRÄNDRAD | https://regionblekinge.se/samverkan-blekinge/halsa/vard-och-behandling/aktuellt-vard-och-behandling.html",
   "OFÖRÄNDRAD | https://regionblekinge.se/om-webbplatsen/nyheter/nyheter-och-pressmeddelande.html",
   "OFÖRÄNDRAD | https://vardgivare.regionkalmar.se/samverkan--avtal/halsoval/",
-  "ÄNDRAD | https://vardgivare.regionkalmar.se/nyheter/",
-  "ÄNDRAD | https://regionkalmar.se/nyhetslista/",
+  "OFÖRÄNDRAD | https://vardgivare.regionkalmar.se/nyheter/",
+  "OFÖRÄNDRAD | https://regionkalmar.se/nyhetslista/",
   "OFÖRÄNDRAD | https://vardgivare.regionkalmar.se/samverkan--avtal/halsoval/bilagor/",
   "OFÖRÄNDRAD | https://vardgivare.regionkalmar.se/samverkan--avtal/halsoval/ersattning-for-varden/",
   "OFÖRÄNDRAD | https://regionkalmar.se/politik-och-demokrati/moten-och-handlingar/",
@@ -175,7 +86,7 @@
   "OFÖRÄNDRAD | https://viss.nu/aktuellt",
   "OFÖRÄNDRAD | https://vardgivarguiden.se/avtal/samverkansomraden/samverkan-vid-utskrivning/om-lagen/",
   "OFÖRÄNDRAD | https://skr.se/halsaochsjukvard/ekonomiochavgiftersjukvard/riksavtalforutomlansvard.7875.html",
-  "ÄNDRAD | https://www.regeringen.se/remisser/",
+  "OFÖRÄNDRAD | https://www.regeringen.se/remisser/",
   "OFÖRÄNDRAD | https://www.riksdagen.se/sv/dokument-och-lagar/",
   "OFÖRÄNDRAD | https://www.ehalsomyndigheten.se/verksamhet/driftinformation/",
   "OFÖRÄNDRAD | https://www.inera.se/driftstatus",
